@@ -70,11 +70,54 @@ def rolling_figure():
     plt.close(fig)
 
 
+REALTIME = fc.ROOT / "results" / "realtime" / "realtime_vs_revised.csv"
+# categorical slots 1-3 of the reference palette (blue, orange, aqua), plus a marker shape per model
+RT_MODELS = (("AR-m", "#2a78d6", "s", "AR-m (linear)"),
+             ("GB-m", "#eb6834", "o", "GB-m (boosting)"),
+             ("RF-m+F", "#1baf7a", "^", "RF-m+F (random forest)"))
+
+
+def realtime_figure():
+    """Experiments 7 and 8: monthly-rate models relative to RW-B, revised data vs real time."""
+    t = pd.read_csv(REALTIME)
+    periods = list(dict.fromkeys(t.period))
+    horizons = sorted(t.horizon.unique())
+    fig, axes = plt.subplots(1, len(periods), figsize=(10, 3.9), sharey=True)
+    for ax, per in zip(axes, periods):
+        g = t[t.period == per].set_index("horizon").loc[horizons]
+        for k, (m, c, mk, _) in enumerate(RT_MODELS):
+            x = np.arange(len(horizons)) + (k - 1) * 0.22
+            rev, rt = g[f"{m} rev"].values, g[f"{m} rt"].values
+            ax.vlines(x, rev, rt, color=c, lw=2, alpha=0.6)
+            ax.scatter(x, rev, s=46, marker=mk, facecolors="white", edgecolors=c, linewidths=1.6, zorder=3)
+            ax.scatter(x, rt, s=46, marker=mk, color=c, edgecolors=c, linewidths=1.6, zorder=4)
+        ax.axhline(1, color="#555555", lw=0.9)
+        ax.set_xticks(np.arange(len(horizons)), [f"{h}m" for h in horizons])
+        ax.set_title(per.replace("2020-", "2020-26"), fontsize=10)
+        ax.grid(axis="y", alpha=0.25)
+        for s in ("top", "right"):
+            ax.spines[s].set_visible(False)
+        ax.set_xlabel("Forecast horizon")
+    axes[0].set_ylabel("RMSE relative to RW-B")
+    handles = [plt.Line2D([], [], color=c, marker=mk, ls="", ms=7, label=lab) for _, c, mk, lab in RT_MODELS]
+    handles += [plt.Line2D([], [], color="#555555", marker="o", ls="", ms=7, mfc="white", label="revised data"),
+                plt.Line2D([], [], color="#555555", marker="o", ls="", ms=7, label="real time")]
+    fig.legend(handles=handles, loc="lower center", ncol=5, frameon=False, fontsize=8.5)
+    fig.suptitle("Monthly-rate models relative to the base-effect random walk (below 1 = better)", fontsize=11)
+    fig.tight_layout(rect=(0, 0.09, 1, 1))
+    out = REALTIME.parent / "figure_realtime.png"
+    fig.savefig(out, dpi=160)
+    plt.close(fig)
+    return out
+
+
 def main():
     for h in (3, 12):
         forecasts_figure(h)
     rolling_figure()
     print("saved figures to", fc.OUT)
+    if REALTIME.exists():
+        print("saved", realtime_figure())
 
 
 if __name__ == "__main__":
