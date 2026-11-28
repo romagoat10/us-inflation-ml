@@ -186,8 +186,16 @@ def factors_em(panel: pd.DataFrame, upto: pd.Timestamp, k: int) -> pd.DataFrame:
        estimated loadings.
     All statistics use the window TRAIN_FROM..upto only.
     """
-    w = panel.loc[TRAIN_FROM:upto]
-    w = remove_outliers(w, w)
+    return em_project(em_fit(panel, upto, k), panel)
+
+
+def em_fit(panel: pd.DataFrame, upto: pd.Timestamp, k: int) -> dict:
+    """Steps 1-2: estimate the loadings on the window TRAIN_FROM..upto.
+    Returns everything needed to compute factors for any month (em_project)."""
+    w0 = panel.loc[TRAIN_FROM:upto]
+    med = w0.median()
+    iqr = (w0.quantile(0.75) - w0.quantile(0.25)).replace(0, np.nan)
+    w = w0.mask((w0 - med).abs() > OUTLIER_IQR * iqr)
     w = w.loc[:, (w.notna().sum() >= MIN_OBS) & (w.std() > 0)]
     mu, sd = w.mean(), w.std()
     z = ((w - mu) / sd).values
@@ -207,8 +215,18 @@ def factors_em(panel: pd.DataFrame, upto: pd.Timestamp, k: int) -> pd.DataFrame:
         prev = cur
     factors_em.iterations = it + 1
     load = np.linalg.eigh(zf.T @ zf)[1][:, ::-1][:, :k]   # loadings, orthonormal columns
-    allz = remove_outliers(panel[w.columns], panel.loc[TRAIN_FROM:upto, w.columns])
-    allz = ((allz - mu) / sd).values
+    cols = w.columns
+    return {"cols": cols, "med": med[cols], "iqr": iqr[cols], "mu": mu, "sd": sd,
+            "load": load, "k": k}
+
+
+def em_project(fit: dict, panel: pd.DataFrame) -> pd.DataFrame:
+    """Step 3: factors for every month of `panel`, using the loadings from em_fit.
+    Series the fit used but `panel` lacks are treated as missing."""
+    cols, k, load = fit["cols"], fit["k"], fit["load"]
+    x = panel.reindex(columns=cols)
+    x = x.mask((x - fit["med"]).abs() > OUTLIER_IQR * fit["iqr"])
+    allz = ((x - fit["mu"]) / fit["sd"]).values
     obs = ~np.isnan(allz)
     full = obs.all(axis=1)
     f = np.full((len(panel), k), np.nan)

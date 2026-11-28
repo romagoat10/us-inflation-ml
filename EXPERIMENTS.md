@@ -12,8 +12,9 @@ Every experiment in this project, in the order it was run. Each entry gives why 
 | 5 | **Confirmatory run** | full FRED-MD (126 series) | `results/fredmd_change/` |
 | 6 | Robustness: FRED-MD factor step | full FRED-MD | `results/fredmd_change_em/` |
 | 7 | Follow-up: forecast monthly rates | full FRED-MD | `results/fredmd_monthly_em/` |
+| 8 | Real-time data (historical vintages) | 317 FRED-MD vintages | `results/realtime/` |
 
-Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is **confirmatory**: the design was written down in [DESIGN.md](DESIGN.md) before it was run, and it was run once. Experiments 6 and 7 were added afterwards, and they are labeled as such.
+Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is **confirmatory**: the design was written down in [DESIGN.md](DESIGN.md) before it was run, and it was run once. Experiments 6–8 were added afterwards, and they are labeled as such.
 
 ---
 
@@ -81,13 +82,26 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - The linear model in the same setup (AR-m) never beats RW-B significantly and is within 3% of AR12, so the gain is specific to machine learning.
   - Forecasting monthly rates makes gradient boosting 10–12% more accurate than the direct version before 2020.
   - Nothing is significant in 2008–19 or at 12 months.
-- **Led to:** a refined conclusion. Most of machine learning's edge over the random walk is the base effect, but a real, modest edge of 10–17% remains in some periods when the trees forecast monthly rates. This was found after the main run, so it needs confirming on new data.
+- **Led to:** a possible real ML edge of 10–17% in some periods. It was found after the main run, so it had to be tested on new data (experiment 8).
+
+---
+
+## 8. Real-time data (historical FRED-MD vintages)
+
+- **Why:** every earlier experiment uses one FRED-MD file from October 2026, so the models see data revised years later. A forecaster in 2005 only had the 2005 data. Real-time data is also new data for the result of experiment 7.
+- **What:** 317 monthly FRED-MD vintages (August 1999 to December 2025). The forecast made at month t uses the vintage dated t+1, the first that contains month t. Models are refit every 3 months on that date's vintage with the same settings and FRED-MD factor step; factor loadings from the refit vintage are applied to each month's own vintage. RW and RW-B use real-time CPI too. Outcomes come from the October 2026 vintage. 311 origins, 2000-01 to 2025-11; October 2025 is skipped (its CPI was never published). Nine models (GB+X left out), Holm across all nine. Script: `realtime.py`, results in `results/realtime/`.
+- **Found:**
+  - The base effect holds: RW-B is 18–28% better than the random walk at 1 and 3 months in every period (20–35% with revised data).
+  - Direct models look the same as before: GB at 3 months after 2020 is still the only significant win (0.87), and AR12 is almost as good (0.88).
+  - The monthly-rate gain mostly disappears. In 2000–07 the trees are only 2–7% better than RW-B at 1 and 3 months (10–17% with revised data). Only 1 of 48 monthly-rate cells is still significant (RF-m+F at 1 month in 2000–07, 0.93), also with Holm over the four monthly models only, as in experiment 7.
+  - After 2020 the trees are still 8–23% better than RW-B, but with about 70–80 forecasts nothing is significant, and the linear AR-m is close (0.83–0.89).
+- **Led to:** the final conclusion. Machine learning's edge over the random walk is mostly the base effect, and the small extra gain from forecasting monthly rates does not hold up reliably in real time.
 
 ---
 
 ## Next experiments (planned, not run yet)
 
-1. Real-time FRED-MD vintages instead of revised data. This would also confirm experiment 7 on new data.
+1. Tests for nested models and changing rankings: Clark–West, Giacomini–Rossi, a model confidence set.
 2. LASSO, ridge and a small neural network, tuned on a hold-out period before 2000.
 3. Core CPI and PCE inflation as targets.
 4. The same test for the UK and Kazakhstan.

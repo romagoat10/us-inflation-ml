@@ -44,9 +44,11 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **6. Robustness: the standard FRED-MD factor step does not change the conclusions.** I repeated the run with the McCracken–Ng treatment: outliers (more than 10 interquartile ranges from the median) set to missing, gaps filled by the EM algorithm, ragged edge handled by least squares (`$env:US_FACTORS = "em"`, results in `results/fredmd_change_em/`). It removes 162 outliers by 2025, 80 of them in 2020–21. After 2020 it cuts FAAR's error by 16–23% and GB+F's by up to 12%, because the pandemic outliers had distorted the simple factors. Before 2020 nothing changes by more than 0.04. GB at 3 months after 2020 is still the only significant win over RW-B, and GB+F is still no better than GB without factors.
 
-**7. Follow-up: when the models forecast monthly inflation and add it up, a modest machine-learning edge appears.** This is how Medeiros et al. (2021) set up their models (`monthly.py`, results in `results/fredmd_monthly_em/`). The tree models then beat RW-B by 10–17% at 1–6 months in 2000–07 and by 12–13% at 3 months after 2020 (significant after the Holm correction). The linear model in the same setup does not, and nothing is significant in 2008–19 or at 12 months. This was found after the main run, so it still needs confirming on new data.
+**7. Follow-up: when the models forecast monthly inflation and add it up, a modest machine-learning edge appears.** This is how Medeiros et al. (2021) set up their models (`monthly.py`, results in `results/fredmd_monthly_em/`). The tree models then beat RW-B by 10–17% at 1–6 months in 2000–07 and by 12–13% at 3 months after 2020 (significant after the Holm correction). The linear model in the same setup does not, and nothing is significant in 2008–19 or at 12 months. This was found after the main run, so it was tested again on real-time data (point 8).
 
-**Conclusion so far:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, machine learning keeps a real but modest edge in some periods when it forecasts monthly rates. Any honest comparison should include a benchmark that knows the base effect.
+**8. Real-time data: the base effect holds, the monthly-rate gain mostly does not.** Each forecast uses only the FRED-MD vintage published at the time (317 vintages, 1999–2025; `realtime.py`, results in `results/realtime/`). RW-B is still 18–28% better than the random walk at 1 and 3 months. But the tree models' gain over RW-B in 2000–07 shrinks from 10–17% to 2–7%, and only 1 of 48 monthly-rate cells stays significant. After 2020 the trees are still 8–23% better, but none of it is significant.
+
+**Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain when the trees forecast monthly rates is small and does not hold up reliably in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
 
@@ -167,14 +169,14 @@ Predicting the change from today fixes both, and is standard in the forecasting 
 
 ## Limitations
 
-- Final revised data, not the data available in real time (CPI is barely revised, but payrolls and industrial production are), and no allowance for publication lags.
+- Points 1–7 use final revised data; only point 8 uses real-time vintages (and ignores the exact release day within the month).
 - Plain principal-component factors (5 of them) and tree settings chosen once and never tuned. The FRED-MD outlier and EM treatment does not change the conclusions, but targeted predictors or tuned models might. Tuning after seeing the results would be worse, so it needs a hold-out period.
 - One country so far in this setup (the Kazakhstan study predates the base-effect benchmark).
 - The Holm correction is applied across models within each horizon and period, not across all 12 horizon-period cells.
 
 ## Next steps
 
-1. Real-time FRED-MD vintages (the St. Louis Fed publishes every monthly vintage since 1999).
+1. Tests for nested models and changing rankings (Clark–West, Giacomini–Rossi, model confidence set).
 2. Targeted predictors, a data-driven number of factors, and tuned models, tested on a hold-out period.
 3. Add survey inflation expectations (Michigan, SPF) and neural networks.
 4. Apply the base-effect benchmark to Kazakhstan and the UK to see if the finding holds in other economies.
