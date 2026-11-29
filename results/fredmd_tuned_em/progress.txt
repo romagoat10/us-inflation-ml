@@ -1,0 +1,103 @@
+Tuned trees: data fredmd, factors em -> C:\Users\Нурай\Desktop\us-inflation-ml\results\fredmd_tuned_em; 18 GB and 9 RF settings
+  tuning refit 1985-01 (1/15, 218s)
+  tuning refit 1986-01 (2/15, 435s)
+  tuning refit 1987-01 (3/15, 676s)
+  tuning refit 1988-01 (4/15, 908s)
+  tuning refit 1989-01 (5/15, 1141s)
+  tuning refit 1990-01 (6/15, 1380s)
+  tuning refit 1991-01 (7/15, 1622s)
+  tuning refit 1992-01 (8/15, 1867s)
+  tuning refit 1993-01 (9/15, 2119s)
+  tuning refit 1994-01 (10/15, 2370s)
+  tuning refit 1995-01 (11/15, 2627s)
+  tuning refit 1996-01 (12/15, 2888s)
+  tuning refit 1997-01 (13/15, 3153s)
+  tuning refit 1998-01 (14/15, 3422s)
+  tuning refit 1999-01 (15/15, 3679s)
+Chosen settings: GB: learning_rate=0.01,max_depth=2,n_estimators=800; RF+F: min_samples_leaf=1,max_features=1.0; GB-m: learning_rate=0.01,max_depth=2,n_estimators=300; RF-m+F: min_samples_leaf=5,max_features=0.33
+
+Tuning results (RMSE relative to RW-B, 1985-1999), best 5 per family
+family                                         setting    h1    h3    h6   h12  score  n_val
+    GB learning_rate=0.01,max_depth=2,n_estimators=800 1.091 1.161 1.184 1.255 1.1726    168
+    GB learning_rate=0.03,max_depth=2,n_estimators=300 1.083 1.161 1.169 1.282 1.1738    168
+    GB learning_rate=0.01,max_depth=3,n_estimators=300 1.125 1.195 1.189 1.237 1.1865    168
+    GB learning_rate=0.01,max_depth=3,n_estimators=800 1.121 1.153 1.173 1.313 1.1900    168
+    GB learning_rate=0.01,max_depth=4,n_estimators=300 1.112 1.188 1.192 1.268 1.1900    168
+family                              setting    h1    h3    h6   h12  score  n_val
+  RF+F  min_samples_leaf=1,max_features=1.0 1.059 1.127 1.056 0.937 1.0446    168
+  RF+F  min_samples_leaf=5,max_features=1.0 1.047 1.140 1.060 0.942 1.0471    168
+  RF+F  min_samples_leaf=1,max_features=0.5 1.088 1.127 1.051 0.956 1.0556    168
+  RF+F  min_samples_leaf=5,max_features=0.5 1.077 1.136 1.051 0.960 1.0558    168
+  RF+F min_samples_leaf=1,max_features=0.33 1.121 1.144 1.053 0.987 1.0763    168
+family                                         setting    h1    h3    h6   h12  score  n_val
+  GB-m learning_rate=0.01,max_depth=2,n_estimators=300 1.019 0.974 1.000 1.090 1.0207    168
+  GB-m learning_rate=0.01,max_depth=2,n_estimators=800 1.041 0.971 1.004 1.134 1.0375    168
+  GB-m learning_rate=0.01,max_depth=3,n_estimators=300 1.021 0.989 1.014 1.141 1.0411    168
+  GB-m learning_rate=0.03,max_depth=2,n_estimators=300 1.048 0.972 1.011 1.151 1.0454    168
+  GB-m learning_rate=0.01,max_depth=4,n_estimators=300 1.018 1.001 1.031 1.181 1.0576    168
+family                               setting    h1    h3    h6   h12  score  n_val
+RF-m+F  min_samples_leaf=5,max_features=0.33 0.963 0.939 0.945 0.994 0.9603    168
+RF-m+F min_samples_leaf=20,max_features=0.33 0.973 0.950 0.957 1.003 0.9708    168
+RF-m+F   min_samples_leaf=5,max_features=0.5 0.985 0.952 0.952 1.011 0.9748    168
+RF-m+F   min_samples_leaf=5,max_features=1.0 0.982 0.953 0.953 1.021 0.9774    168
+RF-m+F  min_samples_leaf=1,max_features=0.33 0.977 0.952 0.963 1.022 0.9785    168
+  final refit 2000-01 (1/107, 24s)
+  final refit 2002-01 (9/107, 219s)
+  final refit 2004-01 (17/107, 421s)
+  final refit 2006-01 (25/107, 629s)
+  final refit 2008-01 (33/107, 857s)
+  final refit 2010-01 (41/107, 1091s)
+  final refit 2012-01 (49/107, 1314s)
+  final refit 2014-01 (57/107, 1542s)
+  final refit 2016-01 (65/107, 1776s)
+  final refit 2018-01 (73/107, 2029s)
+  final refit 2020-01 (81/107, 2264s)
+  final refit 2022-01 (89/107, 2504s)
+  final refit 2024-01 (97/107, 2751s)
+  final refit 2026-01 (105/107, 2993s)
+
+2000-2026: tuned models relative to RW-B; Holm-adjusted DM and Clark-West p
+ horizon    period   n  GB-t_vs_RWB  GB-t_p_dm  GB-t_p_cw  GB+F-t_vs_RWB  GB+F-t_p_dm  GB+F-t_p_cw  RF+F-t_vs_RWB  RF+F-t_p_dm  RF+F-t_p_cw  GB-m-t_vs_RWB  GB-m-t_p_dm  GB-m-t_p_cw  GB-m+F-t_vs_RWB  GB-m+F-t_p_dm  GB-m+F-t_p_cw  RF-m+F-t_vs_RWB  RF-m+F-t_p_dm  RF-m+F-t_p_cw
+       1 2000-2007  95         1.01      1.000      0.084           1.03        1.000        0.225           1.03        1.000        0.225           0.94        0.098        0.000             0.93          0.052          0.000             0.89          0.000          0.000
+       1 2008-2019 144         1.04      1.000      0.093           1.01        1.000        0.093           1.03        1.000        0.053           0.93        0.365        0.003             0.89          0.232          0.004             0.90          0.073          0.001
+       1     2020-  69         0.87      0.152      0.008           0.93        0.479        0.026           0.97        0.562        0.026           0.91        0.152        0.005             0.92          0.198          0.010             0.87          0.096          0.006
+       3 2000-2007  93         0.97      1.000      0.027           1.03        1.000        0.166           1.04        1.000        0.166           0.87        0.004        0.000             0.88          0.003          0.000             0.88          0.004          0.000
+       3 2008-2019 144         1.06      0.845      0.652           1.12        0.845        0.959           1.14        0.688        0.959           0.95        0.845        0.020             0.95          0.845          0.131             0.91          0.383          0.019
+       3     2020-  71         0.88      0.015      0.002           0.99        0.783        0.115           1.06        0.469        0.352           0.90        0.160        0.015             0.89          0.087          0.008             0.86          0.020          0.002
+       6 2000-2007  90         1.00      1.000      0.150           1.04        1.000        0.150           0.99        1.000        0.150           0.87        0.058        0.003             0.88          0.064          0.002             0.88          0.022          0.002
+       6 2008-2019 144         1.07      0.519      1.000           1.16        0.969        1.000           1.18        0.969        1.000           0.94        0.969        0.052             0.93          0.969          0.052             0.89          0.260          0.019
+       6     2020-  74         0.91      0.110      0.045           0.98        0.848        0.256           1.05        0.848        0.435           0.86        0.230        0.059             0.86          0.230          0.059             0.86          0.183          0.046
+      12 2000-2007  84         0.99      1.000      0.400           1.11        1.000        0.400           1.00        1.000        0.400           0.97        1.000        0.271             1.03          1.000          0.400             0.98          1.000          0.400
+      12 2008-2019 144         1.02      1.000      0.295           0.96        1.000        0.295           0.96        1.000        0.295           0.97        1.000        0.092             0.91          1.000          0.011             0.85          0.306          0.033
+      12     2020-  80         0.84      0.264      0.076           0.86        0.264        0.076           0.94        0.508        0.102           0.79        0.264        0.076             0.78          0.264          0.076             0.82          0.264          0.076
+
+Tuned relative to untuned (two-sided DM p)
+ horizon    period  GB-t_vs_untuned  p_GB-t_vs_untuned  GB+F-t_vs_untuned  p_GB+F-t_vs_untuned  RF+F-t_vs_untuned  p_RF+F-t_vs_untuned  GB-m-t_vs_untuned  p_GB-m-t_vs_untuned  GB-m+F-t_vs_untuned  p_GB-m+F-t_vs_untuned  RF-m+F-t_vs_untuned  p_RF-m+F-t_vs_untuned
+       1 2000-2007             1.01              0.390               1.00                0.782               0.96                0.135               1.04                0.020                 1.00                  0.979                 1.01                  0.168
+       1 2008-2019             0.99              0.385               0.98                0.100               0.96                0.372               1.02                0.572                 1.00                  0.966                 1.01                  0.559
+       1     2020-             1.00              0.992               1.01                0.128               0.99                0.739               1.04                0.309                 0.98                  0.513                 1.00                  0.869
+       3 2000-2007             1.03              0.026               1.02                0.089               1.00                0.941               1.05                0.031                 1.01                  0.644                 1.00                  1.000
+       3 2008-2019             1.00              0.705               1.00                0.744               1.04                0.200               1.02                0.573                 0.98                  0.709                 1.00                  0.814
+       3     2020-             1.02              0.074               1.01                0.100               1.01                0.653               1.03                0.457                 1.02                  0.357                 0.98                  0.074
+       6 2000-2007             1.01              0.483               1.00                0.977               0.98                0.329               1.00                0.960                 0.95                  0.415                 1.02                  0.080
+       6 2008-2019             1.01              0.151               1.00                0.441               1.03                0.307               1.00                0.867                 0.96                  0.633                 1.00                  0.808
+       6     2020-             1.04              0.041               1.02                0.139               1.01                0.281               1.02                0.705                 0.99                  0.765                 0.97                  0.142
+      12 2000-2007             0.99              0.639               0.99                0.543               0.99                0.547               0.99                0.835                 0.89                  0.304                 1.02                  0.146
+      12 2008-2019             1.00              0.585               1.00                0.464               1.01                0.661               1.00                0.891                 0.95                  0.608                 1.00                  0.704
+      12     2020-             1.02              0.102               1.00                0.724               1.03                0.303               1.00                0.975                 0.96                  0.512                 0.98                  0.127
+
+Tuned trees relative to linear models (two-sided DM p)
+ horizon    period  GB-t_vs_AR12  p_GB-t_vs_AR12  GB-m-t_vs_AR-m  p_GB-m-t_vs_AR-m  RF-m+F-t_vs_AR-m  p_RF-m+F-t_vs_AR-m  GB-m-t_vs_Ridge-m  p_GB-m-t_vs_Ridge-m  RF-m+F-t_vs_Ridge-m  p_RF-m+F-t_vs_Ridge-m
+       1 2000-2007          1.07           0.169            1.01             0.823              0.95               0.137               1.11                0.046                 1.05                  0.345
+       1 2008-2019          1.15           0.084            1.04             0.452              1.00               0.937               1.12                0.337                 1.08                  0.502
+       1     2020-          1.00           0.960            1.05             0.257              1.00               0.956               1.07                0.391                 1.02                  0.707
+       3 2000-2007          1.03           0.610            0.93             0.216              0.94               0.339               0.93                0.211                 0.94                  0.264
+       3 2008-2019          1.05           0.518            0.95             0.331              0.92               0.053               1.00                0.982                 0.96                  0.627
+       3     2020-          1.02           0.699            1.04             0.447              1.00               0.958               1.13                0.083                 1.09                  0.183
+       6 2000-2007          0.97           0.675            0.86             0.012              0.87               0.022               0.85                0.064                 0.86                  0.049
+       6 2008-2019          0.99           0.904            0.90             0.160              0.85               0.056               0.92                0.636                 0.87                  0.417
+       6     2020-          1.07           0.382            1.01             0.779              1.02               0.780               1.11                0.155                 1.12                  0.246
+      12 2000-2007          0.84           0.002            0.83             0.000              0.84               0.002               0.82                0.102                 0.83                  0.059
+      12 2008-2019          0.90           0.219            0.88             0.191              0.78               0.063               0.85                0.521                 0.75                  0.298
+      12     2020-          1.03           0.639            0.96             0.546              0.99               0.913               1.08                0.147                 1.12                  0.147
+ALL DONE

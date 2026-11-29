@@ -56,6 +56,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **12. All models at once, and over time.** A 90% model confidence set never excludes RW-B (all 12 cells, revised and real time), while the plain random walk is excluded in 5 of 12 revised cells. A fluctuation test (rolling 60-month windows) finds significant gains over RW-B only in windows containing the 2008–09 swing in inflation (`mcs_fluctuation.py`, results in `results/mcs_fluctuation/`).
 
+**13. Tuned trees.** Tree settings tuned on 1985–99 only and then run once on 2000–2026 are within 0.89–1.05 of the untuned ones and never significantly better; mostly the same cells beat RW-B (`tune_trees.py`, results in `results/fredmd_tuned_em/`).
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
@@ -178,13 +180,13 @@ Predicting the change from today fixes both, and is standard in the forecasting 
 ## Limitations
 
 - Points 1–7 use final revised data; only point 8 uses real-time vintages (and ignores the exact release day within the month).
-- Plain principal-component factors (5 of them) and tree settings chosen once and never tuned. The FRED-MD outlier and EM treatment does not change the conclusions, but targeted predictors or tuned models might. Tuning after seeing the results would be worse, so it needs a hold-out period.
+- Plain principal-component factors (5 of them). Tree settings were tuned once on 1985–99 over a small grid and changed little (point 13); targeted predictors or a data-driven number of factors might still help.
 - One country so far in this setup (the Kazakhstan study predates the base-effect benchmark).
 - The Holm correction is applied across models within each horizon and period, not across all 12 horizon-period cells.
 
 ## Next steps
 
-1. Targeted predictors, a data-driven number of factors, and tuned models, tested on a hold-out period.
+1. Targeted predictors and a data-driven number of factors.
 2. Add survey inflation expectations (Michigan, SPF) and neural networks.
 3. Apply the base-effect benchmark to Kazakhstan and the UK to see if the finding holds in other economies.
 

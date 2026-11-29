@@ -135,6 +135,15 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - Fluctuation: no model is ever significantly worse than RW-B; nothing at 12 months. All significant gains come from windows containing 2008–09 (12-month CPI inflation 5.5% in July 2008, −2.0% in July 2009): RF-m+F at 1, 3, 6 months, GB-m at 1, 3, and AR12, AR-m, Ridge-m at 1 month. After 2020 models approach but never cross the band.
 - **Led to:** the ML gain over RW-B is one episode, not a steady edge, and at 1 month linear models share it.
 
+## 13. Tuned trees
+
+- **Why:** the tree settings were chosen once and never tuned; the trees might just be badly set.
+- **What:** grids tuned on 1985–99 only (origins 1985-01 to 1999-12, targets ≤ 1999-12, refit every 12 months): GB 18 settings (learning rate 0.01/0.03/0.1, depth 2/3/4, 300/800 trees), RF 9 settings (min leaf 1/5/20, max features 0.33/0.5/1.0). Score: RMSE relative to RW-B averaged over the four horizons. The best setting per family (GB, RF+F, GB-m, RF-m+F; GB's also for GB+F, GB-m's for GB-m+F) run once on 2000–2026 as before. Script: `tune_trees.py`, results in `results/fredmd_tuned_em/`. About 2 hours.
+- **Found:**
+  - Chosen: GB learning rate 0.01, depth 2, 800 trees; GB-m 0.01, depth 2, 300 trees; RF+F leaf 1, all inputs; RF-m+F leaf 5, a third of inputs. In 1985–99 only RF-m+F beat RW-B (0.96); direct GB was 17–26% worse.
+  - 2000–2026: tuned ÷ untuned between 0.89 and 1.05, never significantly better, significantly worse in 4 of 72 (by 3–5%). Tuned models beat RW-B significantly in 7 of 72 cells, mostly the same cells as before; tuned monthly-rate trees beat AR-m only at 6 and 12 months in 2000–07.
+- **Led to:** the results do not depend on the tree settings.
+
 ---
 
 ## Next experiments (planned, not run yet)
