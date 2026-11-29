@@ -52,6 +52,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **10. A test for nested models (Clark–West): RW-B can be improved, but not mainly by machine learning.** RW-B is nested in the linear models, so the Diebold–Mariano test is too strict (`clark_west.py`, results in `results/clark_west/`). With the Clark–West test many more models beat RW-B, linear ones nearly as often as trees (CPI monthly-rate setup: AR-m 6 of 12 cells, trees 26 of 36). Tested directly against the linear AR-m, the trees win in only 5 of 36 cells for CPI (all 2000–07) and in none for PCE, CPI less food or real time.
 
+**11. LASSO and ridge on the whole panel: the short-horizon gain is not nonlinearity.** Linear models with all ~135 inputs (`lasso_ridge.py`, results in `results/fredmd_lasso_ridge_em/`) are as accurate as the trees at 1 and 3 months, and at 3 months after 2020 all four versions beat RW-B significantly. The trees beat them only at 3–12 months in 2000–07; at 6–12 months before 2020 LASSO and ridge are worse than RW-B.
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)

@@ -116,11 +116,21 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - Trees vs AR-m: significantly better in 5 of 36 cells for CPI (all 2000–07, 3–12 months), 0 for PCE, CPI less food and real time.
 - **Led to:** RW-B can be improved upon, but mostly by using the monthly rates, which a linear model does as well. The main conclusion stands.
 
+## 11. Robustness: LASSO and ridge on the whole panel
+
+- **Why:** the trees differ from AR12/AR-m in two ways: they see the whole panel, and they are nonlinear. A linear model with all the inputs separates the two.
+- **What:** LASSO and ridge on every transformed FRED-MD series (outliers removed, >10% missing dropped), the last 12 monthly rates and pi12 (about 135 inputs), standardized with training-window statistics. Direct (change in pi12) and monthly-rate (LASSO-m, Ridge-m) versions. Penalty chosen at each refit by 5-fold time-series cross-validation on the training window only. Revised data, CPI. Script: `lasso_ridge.py` (`US_DATA=fredmd`, `US_FACTORS=em`), results in `results/fredmd_lasso_ridge_em/`. About 50 minutes.
+- **Found:**
+  - 1 month: 8–19% better than RW-B (monthly-rate trees 9–12%). 3 months after 2020: all four significantly better than RW-B (0.79–0.85). Ridge-m also at 1 month in 2000–07 (0.85).
+  - 6 and 12 months before 2020: worse than RW-B (direct 3–27%, monthly-rate 2–19%).
+  - Trees beat LASSO-m/Ridge-m in 7 of 36 comparisons, all 2000–07 at 3–12 months; nowhere else. LASSO/ridge beat AR12/AR-m in only 1 of 48.
+- **Led to:** the short-horizon gain over RW-B is not nonlinearity; the trees' nonlinear edge is limited to 3–12 months in 2000–07 with revised data.
+
 ---
 
 ## Next experiments (planned, not run yet)
 
 1. Tests for changing rankings and many models at once: Giacomini–Rossi, a model confidence set.
-2. LASSO, ridge and a small neural network, tuned on a hold-out period before 2000.
+2. A small neural network, tuned on a hold-out period before 2000.
 3. Core CPI and core PCE (not in FRED-MD; they would need separate BLS/BEA data).
 4. The same test for the UK and Kazakhstan.
