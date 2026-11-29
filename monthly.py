@@ -34,7 +34,8 @@ import forecast as fc
 
 MAX_J = max(fc.HORIZONS)
 OUT = fc.ROOT / "results" / (("fredmd_monthly" if fc.DATASET == "fredmd" else "monthly")
-                             + ("_em" if fc.FACTORS == "em" else ""))
+                             + ("_em" if fc.FACTORS == "em" else "")
+                             + ("" if fc.PRICE == "CPIAUCSL" else f"_{fc.PRICE}"))
 OUT.mkdir(parents=True, exist_ok=True)
 MODELS = {"AR-m": lambda: LinearRegression(), "GB-m": fc.gb, "GB-m+F": fc.gb, "RF-m+F": fc.rf}
 

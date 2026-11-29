@@ -31,6 +31,8 @@ with Diebold-Mariano tests (Newey-West variance) against RW.
     set US_FACTORS=em as well for the McCracken-Ng factor step (outliers + EM)
                                   -> results/fredmd_change_em/
     python forecast.py levels     -> results/levels/  (trees predict the level; first run)
+    set US_PRICE=PCEPI (or CPIULFSL) to forecast another FRED-MD price index instead of CPI
+                                  -> results/fredmd_change_em_PCEPI/ (robustness, experiment 9)
 """
 from pathlib import Path
 
@@ -57,8 +59,13 @@ assert TARGET in ("change", "levels")
 # "em" (McCracken and Ng, 2016: outliers removed, gaps filled by the EM algorithm).
 FACTORS = os.environ.get("US_FACTORS", "simple")
 assert FACTORS in ("simple", "em")
+# Price index to forecast (FRED-MD only). The default is headline CPI. For another index the
+# code still calls the target "CPI"; headline CPI then stays in the panel as "CPI_ALL".
+PRICE = os.environ.get("US_PRICE", "CPIAUCSL")
+assert PRICE == "CPIAUCSL" or DATASET == "fredmd"
 OUT = ROOT / "results" / ((TARGET if DATASET == "dbnomics" else f"fredmd_{TARGET}")
-                          + ("_em" if FACTORS == "em" else ""))
+                          + ("_em" if FACTORS == "em" else "")
+                          + ("" if PRICE == "CPIAUCSL" else f"_{PRICE}"))
 OUT.mkdir(parents=True, exist_ok=True)
 
 HORIZONS = (1, 3, 6, 12)
@@ -87,8 +94,11 @@ def load_fred_md() -> tuple[pd.DataFrame, pd.Series]:
     df = raw[~is_t & raw[first].notna()].copy()
     df.index = pd.to_datetime(df[first], format="%m/%d/%Y")
     df = df.drop(columns=first).apply(pd.to_numeric, errors="coerce")
-    df = df.rename(columns=FREDMD_NAMES)
-    tcodes = tcodes.rename(index=FREDMD_NAMES)
+    names = dict(FREDMD_NAMES)
+    if PRICE != "CPIAUCSL":
+        names.update({"CPIAUCSL": "CPI_ALL", PRICE: "CPI"})
+    df = df.rename(columns=names)
+    tcodes = tcodes.rename(index=names)
     return df, tcodes
 
 

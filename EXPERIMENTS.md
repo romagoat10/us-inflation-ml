@@ -97,11 +97,21 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - After 2020 the trees are still 8–23% better than RW-B, but with about 70–80 forecasts nothing is significant, and the linear AR-m is close (0.83–0.89).
 - **Led to:** the final conclusion. Machine learning's edge over the random walk is mostly the base effect, and the small extra gain from forecasting monthly rates does not hold up reliably in real time.
 
+## 9. Robustness: other price indexes (PCE and CPI less food)
+
+- **Why:** every earlier experiment forecasts headline CPI. The Fed targets PCE inflation, and a reader may ask whether the result is specific to CPI.
+- **What:** experiments 6 and 7 repeated with the PCE price index (PCEPI) and CPI less food (CPIULFSL) as the target; headline CPI stays in the panel as a predictor. FRED-MD has no core CPI or core PCE. Set `$env:US_PRICE = "PCEPI"` (or `"CPIULFSL"`) and run `forecast.py`, `ar12_check.py`, `base_effect.py` and `monthly.py`; results in `results/fredmd_change_em_PCEPI/`, `results/fredmd_monthly_em_PCEPI/` and the `_CPIULFSL` folders.
+- **Found:**
+  - The base effect is the same: RW-B is 20–35% better than the random walk at 1 and 3 months for both indexes.
+  - No direct model is significantly better than RW-B anywhere. GB at 3 months after 2020 (the one CPI win, 0.86) is 0.93 for both; AR12 is about as good (0.86–0.92 after 2020 at 1–3 months).
+  - Monthly-rate models: 3 of 48 cells significant for PCE and 2 for CPI less food (8 for CPI).
+- **Led to:** the main finding does not depend on the price index; the small extra ML gain is weakest outside headline CPI.
+
 ---
 
 ## Next experiments (planned, not run yet)
 
 1. Tests for nested models and changing rankings: Clark–West, Giacomini–Rossi, a model confidence set.
 2. LASSO, ridge and a small neural network, tuned on a hold-out period before 2000.
-3. Core CPI and PCE inflation as targets.
+3. Core CPI and core PCE (not in FRED-MD; they would need separate BLS/BEA data).
 4. The same test for the UK and Kazakhstan.

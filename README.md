@@ -48,6 +48,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **8. Real-time data: the base effect holds, the monthly-rate gain mostly does not.** Each forecast uses only the FRED-MD vintage published at the time (317 vintages, 1999–2025; `realtime.py`, results in `results/realtime/`). RW-B is still 18–28% better than the random walk at 1 and 3 months. But the tree models' gain over RW-B in 2000–07 shrinks from 10–17% to 2–7%, and only 1 of 48 monthly-rate cells stays significant. After 2020 the trees are still 8–23% better, but none of it is significant.
 
+**9. Other price indexes: same result.** With the PCE price index or CPI less food as the target (`$env:US_PRICE = "PCEPI"` or `"CPIULFSL"`), RW-B is again 20–35% better than the random walk at 1 and 3 months, no direct model is significantly better than RW-B, and only 2–3 of 48 monthly-rate cells are significant (8 for CPI).
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain when the trees forecast monthly rates is small and does not hold up reliably in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
