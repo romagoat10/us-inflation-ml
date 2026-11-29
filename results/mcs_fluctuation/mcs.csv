@@ -1,0 +1,349 @@
+data,horizon,period,n,model,mcs_p,in_mcs
+revised,1,2000-2007,95,RW,0.002,False
+revised,1,2000-2007,95,RW-B,0.222,True
+revised,1,2000-2007,95,AR12,0.846,True
+revised,1,2000-2007,95,GB,0.087,False
+revised,1,2000-2007,95,AR-m,0.846,True
+revised,1,2000-2007,95,GB-m,0.846,True
+revised,1,2000-2007,95,RF-m+F,0.846,True
+revised,1,2000-2007,95,LASSO,0.846,True
+revised,1,2000-2007,95,Ridge,0.846,True
+revised,1,2000-2007,95,LASSO-m,0.846,True
+revised,1,2000-2007,95,Ridge-m,1.0,True
+revised,1,2000-2007,95,AR,0.001,False
+revised,1,2000-2007,95,FAAR,0.007,False
+revised,1,2000-2007,95,GB+X,0.846,True
+revised,1,2000-2007,95,GB+F,0.087,False
+revised,1,2000-2007,95,RF+F,0.263,True
+revised,1,2000-2007,95,AVG,0.007,False
+revised,1,2000-2007,95,GB-m+F,0.846,True
+revised,1,2008-2019,144,RW,0.07,False
+revised,1,2008-2019,144,RW-B,0.372,True
+revised,1,2008-2019,144,AR12,0.606,True
+revised,1,2008-2019,144,GB,0.216,True
+revised,1,2008-2019,144,AR-m,0.667,True
+revised,1,2008-2019,144,GB-m,0.64,True
+revised,1,2008-2019,144,RF-m+F,0.816,True
+revised,1,2008-2019,144,LASSO,0.816,True
+revised,1,2008-2019,144,Ridge,0.816,True
+revised,1,2008-2019,144,LASSO-m,0.904,True
+revised,1,2008-2019,144,Ridge-m,1.0,True
+revised,1,2008-2019,144,AR,0.089,False
+revised,1,2008-2019,144,FAAR,0.216,True
+revised,1,2008-2019,144,GB+X,0.361,True
+revised,1,2008-2019,144,GB+F,0.361,True
+revised,1,2008-2019,144,RF+F,0.269,True
+revised,1,2008-2019,144,AVG,0.269,True
+revised,1,2008-2019,144,GB-m+F,0.64,True
+revised,1,2020-,69,RW,0.047,False
+revised,1,2020-,69,RW-B,0.433,True
+revised,1,2020-,69,AR12,0.832,True
+revised,1,2020-,69,GB,0.832,True
+revised,1,2020-,69,AR-m,0.832,True
+revised,1,2020-,69,GB-m,0.804,True
+revised,1,2020-,69,RF-m+F,0.804,True
+revised,1,2020-,69,LASSO,1.0,True
+revised,1,2020-,69,Ridge,0.718,True
+revised,1,2020-,69,LASSO-m,0.832,True
+revised,1,2020-,69,Ridge-m,0.832,True
+revised,1,2020-,69,AR,0.031,False
+revised,1,2020-,69,FAAR,0.052,False
+revised,1,2020-,69,GB+X,0.804,True
+revised,1,2020-,69,GB+F,0.707,True
+revised,1,2020-,69,RF+F,0.359,True
+revised,1,2020-,69,AVG,0.164,True
+revised,1,2020-,69,GB-m+F,0.718,True
+revised,3,2000-2007,93,RW,0.018,False
+revised,3,2000-2007,93,RW-B,0.283,True
+revised,3,2000-2007,93,AR12,0.632,True
+revised,3,2000-2007,93,GB,0.556,True
+revised,3,2000-2007,93,AR-m,0.632,True
+revised,3,2000-2007,93,GB-m,1.0,True
+revised,3,2000-2007,93,RF-m+F,0.632,True
+revised,3,2000-2007,93,LASSO,0.632,True
+revised,3,2000-2007,93,Ridge,0.369,True
+revised,3,2000-2007,93,LASSO-m,0.568,True
+revised,3,2000-2007,93,Ridge-m,0.632,True
+revised,3,2000-2007,93,AR,0.003,False
+revised,3,2000-2007,93,FAAR,0.064,False
+revised,3,2000-2007,93,GB+X,0.632,True
+revised,3,2000-2007,93,GB+F,0.556,True
+revised,3,2000-2007,93,RF+F,0.4,True
+revised,3,2000-2007,93,AVG,0.044,False
+revised,3,2000-2007,93,GB-m+F,0.632,True
+revised,3,2008-2019,144,RW,0.146,True
+revised,3,2008-2019,144,RW-B,0.798,True
+revised,3,2008-2019,144,AR12,0.798,True
+revised,3,2008-2019,144,GB,0.68,True
+revised,3,2008-2019,144,AR-m,0.798,True
+revised,3,2008-2019,144,GB-m,0.81,True
+revised,3,2008-2019,144,RF-m+F,1.0,True
+revised,3,2008-2019,144,LASSO,0.798,True
+revised,3,2008-2019,144,Ridge,0.798,True
+revised,3,2008-2019,144,LASSO-m,0.798,True
+revised,3,2008-2019,144,Ridge-m,0.81,True
+revised,3,2008-2019,144,AR,0.107,True
+revised,3,2008-2019,144,FAAR,0.647,True
+revised,3,2008-2019,144,GB+X,0.798,True
+revised,3,2008-2019,144,GB+F,0.68,True
+revised,3,2008-2019,144,RF+F,0.68,True
+revised,3,2008-2019,144,AVG,0.798,True
+revised,3,2008-2019,144,GB-m+F,0.798,True
+revised,3,2020-,71,RW,0.088,False
+revised,3,2020-,71,RW-B,0.154,True
+revised,3,2020-,71,AR12,0.858,True
+revised,3,2020-,71,GB,0.858,True
+revised,3,2020-,71,AR-m,0.858,True
+revised,3,2020-,71,GB-m,0.858,True
+revised,3,2020-,71,RF-m+F,0.75,True
+revised,3,2020-,71,LASSO,0.858,True
+revised,3,2020-,71,Ridge,0.858,True
+revised,3,2020-,71,LASSO-m,0.858,True
+revised,3,2020-,71,Ridge-m,1.0,True
+revised,3,2020-,71,AR,0.108,True
+revised,3,2020-,71,FAAR,0.05,False
+revised,3,2020-,71,GB+X,0.154,True
+revised,3,2020-,71,GB+F,0.159,True
+revised,3,2020-,71,RF+F,0.146,True
+revised,3,2020-,71,AVG,0.154,True
+revised,3,2020-,71,GB-m+F,0.835,True
+revised,6,2000-2007,90,RW,0.26,True
+revised,6,2000-2007,90,RW-B,0.78,True
+revised,6,2000-2007,90,AR12,0.78,True
+revised,6,2000-2007,90,GB,0.78,True
+revised,6,2000-2007,90,AR-m,0.78,True
+revised,6,2000-2007,90,GB-m,0.78,True
+revised,6,2000-2007,90,RF-m+F,1.0,True
+revised,6,2000-2007,90,LASSO,0.26,True
+revised,6,2000-2007,90,Ridge,0.568,True
+revised,6,2000-2007,90,LASSO-m,0.568,True
+revised,6,2000-2007,90,Ridge-m,0.684,True
+revised,6,2000-2007,90,AR,0.028,False
+revised,6,2000-2007,90,FAAR,0.26,True
+revised,6,2000-2007,90,GB+X,0.78,True
+revised,6,2000-2007,90,GB+F,0.78,True
+revised,6,2000-2007,90,RF+F,0.78,True
+revised,6,2000-2007,90,AVG,0.26,True
+revised,6,2000-2007,90,GB-m+F,0.78,True
+revised,6,2008-2019,144,RW,0.128,True
+revised,6,2008-2019,144,RW-B,0.888,True
+revised,6,2008-2019,144,AR12,0.875,True
+revised,6,2008-2019,144,GB,0.888,True
+revised,6,2008-2019,144,AR-m,0.888,True
+revised,6,2008-2019,144,GB-m,0.888,True
+revised,6,2008-2019,144,RF-m+F,1.0,True
+revised,6,2008-2019,144,LASSO,0.822,True
+revised,6,2008-2019,144,Ridge,0.852,True
+revised,6,2008-2019,144,LASSO-m,0.888,True
+revised,6,2008-2019,144,Ridge-m,0.888,True
+revised,6,2008-2019,144,AR,0.888,True
+revised,6,2008-2019,144,FAAR,0.826,True
+revised,6,2008-2019,144,GB+X,0.888,True
+revised,6,2008-2019,144,GB+F,0.875,True
+revised,6,2008-2019,144,RF+F,0.888,True
+revised,6,2008-2019,144,AVG,0.888,True
+revised,6,2008-2019,144,GB-m+F,0.888,True
+revised,6,2020-,74,RW,0.235,True
+revised,6,2020-,74,RW-B,0.235,True
+revised,6,2020-,74,AR12,0.843,True
+revised,6,2020-,74,GB,0.843,True
+revised,6,2020-,74,AR-m,0.843,True
+revised,6,2020-,74,GB-m,0.843,True
+revised,6,2020-,74,RF-m+F,0.82,True
+revised,6,2020-,74,LASSO,0.843,True
+revised,6,2020-,74,Ridge,0.235,True
+revised,6,2020-,74,LASSO-m,0.843,True
+revised,6,2020-,74,Ridge-m,1.0,True
+revised,6,2020-,74,AR,0.235,True
+revised,6,2020-,74,FAAR,0.235,True
+revised,6,2020-,74,GB+X,0.235,True
+revised,6,2020-,74,GB+F,0.44,True
+revised,6,2020-,74,RF+F,0.235,True
+revised,6,2020-,74,AVG,0.235,True
+revised,6,2020-,74,GB-m+F,0.843,True
+revised,12,2000-2007,84,RW,0.923,True
+revised,12,2000-2007,84,RW-B,0.923,True
+revised,12,2000-2007,84,AR12,0.26,True
+revised,12,2000-2007,84,GB,0.923,True
+revised,12,2000-2007,84,AR-m,0.286,True
+revised,12,2000-2007,84,GB-m,0.923,True
+revised,12,2000-2007,84,RF-m+F,0.923,True
+revised,12,2000-2007,84,LASSO,0.171,True
+revised,12,2000-2007,84,Ridge,0.923,True
+revised,12,2000-2007,84,LASSO-m,0.286,True
+revised,12,2000-2007,84,Ridge-m,0.326,True
+revised,12,2000-2007,84,AR,0.171,True
+revised,12,2000-2007,84,FAAR,0.326,True
+revised,12,2000-2007,84,GB+X,1.0,True
+revised,12,2000-2007,84,GB+F,0.631,True
+revised,12,2000-2007,84,RF+F,0.923,True
+revised,12,2000-2007,84,AVG,0.326,True
+revised,12,2000-2007,84,GB-m+F,0.772,True
+revised,12,2008-2019,144,RW,0.794,True
+revised,12,2008-2019,144,RW-B,0.794,True
+revised,12,2008-2019,144,AR12,0.666,True
+revised,12,2008-2019,144,GB,0.794,True
+revised,12,2008-2019,144,AR-m,0.666,True
+revised,12,2008-2019,144,GB-m,0.956,True
+revised,12,2008-2019,144,RF-m+F,1.0,True
+revised,12,2008-2019,144,LASSO,0.666,True
+revised,12,2008-2019,144,Ridge,0.72,True
+revised,12,2008-2019,144,LASSO-m,0.782,True
+revised,12,2008-2019,144,Ridge-m,0.794,True
+revised,12,2008-2019,144,AR,0.852,True
+revised,12,2008-2019,144,FAAR,0.666,True
+revised,12,2008-2019,144,GB+X,0.956,True
+revised,12,2008-2019,144,GB+F,0.956,True
+revised,12,2008-2019,144,RF+F,0.956,True
+revised,12,2008-2019,144,AVG,0.956,True
+revised,12,2008-2019,144,GB-m+F,0.956,True
+revised,12,2020-,80,RW,0.256,True
+revised,12,2020-,80,RW-B,0.263,True
+revised,12,2020-,80,AR12,0.76,True
+revised,12,2020-,80,GB,0.76,True
+revised,12,2020-,80,AR-m,0.76,True
+revised,12,2020-,80,GB-m,0.76,True
+revised,12,2020-,80,RF-m+F,0.76,True
+revised,12,2020-,80,LASSO,0.222,True
+revised,12,2020-,80,Ridge,0.524,True
+revised,12,2020-,80,LASSO-m,0.76,True
+revised,12,2020-,80,Ridge-m,1.0,True
+revised,12,2020-,80,AR,0.76,True
+revised,12,2020-,80,FAAR,0.76,True
+revised,12,2020-,80,GB+X,0.76,True
+revised,12,2020-,80,GB+F,0.76,True
+revised,12,2020-,80,RF+F,0.514,True
+revised,12,2020-,80,AVG,0.76,True
+revised,12,2020-,80,GB-m+F,0.76,True
+real time,1,2000-2007,95,RW,0.004,False
+real time,1,2000-2007,95,RW-B,0.546,True
+real time,1,2000-2007,95,AR12,0.546,True
+real time,1,2000-2007,95,FAAR,0.01,False
+real time,1,2000-2007,95,GB,0.01,False
+real time,1,2000-2007,95,GB+F,0.074,False
+real time,1,2000-2007,95,RF+F,0.546,True
+real time,1,2000-2007,95,AR-m,0.546,True
+real time,1,2000-2007,95,GB-m,0.546,True
+real time,1,2000-2007,95,GB-m+F,0.546,True
+real time,1,2000-2007,95,RF-m+F,1.0,True
+real time,1,2008-2019,144,RW,0.112,True
+real time,1,2008-2019,144,RW-B,0.662,True
+real time,1,2008-2019,144,AR12,0.852,True
+real time,1,2008-2019,144,FAAR,0.342,True
+real time,1,2008-2019,144,GB,0.294,True
+real time,1,2008-2019,144,GB+F,0.662,True
+real time,1,2008-2019,144,RF+F,0.342,True
+real time,1,2008-2019,144,AR-m,0.852,True
+real time,1,2008-2019,144,GB-m,0.852,True
+real time,1,2008-2019,144,GB-m+F,0.852,True
+real time,1,2008-2019,144,RF-m+F,1.0,True
+real time,1,2020-,69,RW,0.054,False
+real time,1,2020-,69,RW-B,0.176,True
+real time,1,2020-,69,AR12,0.985,True
+real time,1,2020-,69,FAAR,0.03,False
+real time,1,2020-,69,GB,0.985,True
+real time,1,2020-,69,GB+F,0.846,True
+real time,1,2020-,69,RF+F,0.525,True
+real time,1,2020-,69,AR-m,0.985,True
+real time,1,2020-,69,GB-m,1.0,True
+real time,1,2020-,69,GB-m+F,0.846,True
+real time,1,2020-,69,RF-m+F,0.985,True
+real time,3,2000-2007,93,RW,0.04,False
+real time,3,2000-2007,93,RW-B,0.83,True
+real time,3,2000-2007,93,AR12,0.83,True
+real time,3,2000-2007,93,FAAR,0.146,True
+real time,3,2000-2007,93,GB,0.605,True
+real time,3,2000-2007,93,GB+F,0.778,True
+real time,3,2000-2007,93,RF+F,0.83,True
+real time,3,2000-2007,93,AR-m,0.9,True
+real time,3,2000-2007,93,GB-m,0.9,True
+real time,3,2000-2007,93,GB-m+F,0.9,True
+real time,3,2000-2007,93,RF-m+F,1.0,True
+real time,3,2008-2019,144,RW,0.145,True
+real time,3,2008-2019,144,RW-B,0.644,True
+real time,3,2008-2019,144,AR12,0.644,True
+real time,3,2008-2019,144,FAAR,0.533,True
+real time,3,2008-2019,144,GB,0.533,True
+real time,3,2008-2019,144,GB+F,0.644,True
+real time,3,2008-2019,144,RF+F,0.644,True
+real time,3,2008-2019,144,AR-m,0.644,True
+real time,3,2008-2019,144,GB-m,0.755,True
+real time,3,2008-2019,144,GB-m+F,0.755,True
+real time,3,2008-2019,144,RF-m+F,1.0,True
+real time,3,2020-,71,RW,0.11,True
+real time,3,2020-,71,RW-B,0.11,True
+real time,3,2020-,71,AR12,0.832,True
+real time,3,2020-,71,FAAR,0.047,False
+real time,3,2020-,71,GB,0.832,True
+real time,3,2020-,71,GB+F,0.11,True
+real time,3,2020-,71,RF+F,0.126,True
+real time,3,2020-,71,AR-m,0.832,True
+real time,3,2020-,71,GB-m,1.0,True
+real time,3,2020-,71,GB-m+F,0.832,True
+real time,3,2020-,71,RF-m+F,0.334,True
+real time,6,2000-2007,90,RW,0.888,True
+real time,6,2000-2007,90,RW-B,0.888,True
+real time,6,2000-2007,90,AR12,0.708,True
+real time,6,2000-2007,90,FAAR,0.708,True
+real time,6,2000-2007,90,GB,0.888,True
+real time,6,2000-2007,90,GB+F,0.888,True
+real time,6,2000-2007,90,RF+F,0.888,True
+real time,6,2000-2007,90,AR-m,0.824,True
+real time,6,2000-2007,90,GB-m,0.888,True
+real time,6,2000-2007,90,GB-m+F,0.888,True
+real time,6,2000-2007,90,RF-m+F,1.0,True
+real time,6,2008-2019,144,RW,0.206,True
+real time,6,2008-2019,144,RW-B,0.76,True
+real time,6,2008-2019,144,AR12,0.76,True
+real time,6,2008-2019,144,FAAR,0.705,True
+real time,6,2008-2019,144,GB,0.76,True
+real time,6,2008-2019,144,GB+F,0.76,True
+real time,6,2008-2019,144,RF+F,0.76,True
+real time,6,2008-2019,144,AR-m,0.76,True
+real time,6,2008-2019,144,GB-m,0.76,True
+real time,6,2008-2019,144,GB-m+F,0.76,True
+real time,6,2008-2019,144,RF-m+F,1.0,True
+real time,6,2020-,74,RW,0.255,True
+real time,6,2020-,74,RW-B,0.277,True
+real time,6,2020-,74,AR12,0.671,True
+real time,6,2020-,74,FAAR,0.277,True
+real time,6,2020-,74,GB,0.671,True
+real time,6,2020-,74,GB+F,0.562,True
+real time,6,2020-,74,RF+F,0.277,True
+real time,6,2020-,74,AR-m,0.671,True
+real time,6,2020-,74,GB-m,1.0,True
+real time,6,2020-,74,GB-m+F,0.671,True
+real time,6,2020-,74,RF-m+F,0.562,True
+real time,12,2000-2007,84,RW,0.783,True
+real time,12,2000-2007,84,RW-B,1.0,True
+real time,12,2000-2007,84,AR12,0.32,True
+real time,12,2000-2007,84,FAAR,0.564,True
+real time,12,2000-2007,84,GB,0.678,True
+real time,12,2000-2007,84,GB+F,0.632,True
+real time,12,2000-2007,84,RF+F,0.783,True
+real time,12,2000-2007,84,AR-m,0.519,True
+real time,12,2000-2007,84,GB-m,0.615,True
+real time,12,2000-2007,84,GB-m+F,0.588,True
+real time,12,2000-2007,84,RF-m+F,0.678,True
+real time,12,2008-2019,144,RW,0.766,True
+real time,12,2008-2019,144,RW-B,0.766,True
+real time,12,2008-2019,144,AR12,0.505,True
+real time,12,2008-2019,144,FAAR,0.63,True
+real time,12,2008-2019,144,GB,0.818,True
+real time,12,2008-2019,144,GB+F,0.818,True
+real time,12,2008-2019,144,RF+F,0.818,True
+real time,12,2008-2019,144,AR-m,0.63,True
+real time,12,2008-2019,144,GB-m,0.818,True
+real time,12,2008-2019,144,GB-m+F,0.818,True
+real time,12,2008-2019,144,RF-m+F,1.0,True
+real time,12,2020-,80,RW,0.163,True
+real time,12,2020-,80,RW-B,0.176,True
+real time,12,2020-,80,AR12,0.718,True
+real time,12,2020-,80,FAAR,0.664,True
+real time,12,2020-,80,GB,0.664,True
+real time,12,2020-,80,GB+F,0.664,True
+real time,12,2020-,80,RF+F,0.432,True
+real time,12,2020-,80,AR-m,0.664,True
+real time,12,2020-,80,GB-m,1.0,True
+real time,12,2020-,80,GB-m+F,0.718,True
+real time,12,2020-,80,RF-m+F,0.664,True

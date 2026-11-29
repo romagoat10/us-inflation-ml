@@ -20,6 +20,9 @@
   li { margin-bottom: 3pt; text-align: justify; }
   .eq { margin: 4pt 0 8pt 18pt; font-family: "Cambria Math", "Times New Roman", serif; }
   table { border-collapse: collapse; margin: 4pt auto 8pt; font-size: 9.2pt; break-inside: avoid; }
+  table.split { break-inside: auto; }
+  tr { break-inside: avoid; }
+  caption { break-after: avoid; }
   th, td { border: 0.6pt solid #000; padding: 1.5pt 6pt; vertical-align: top; text-align: left; }
   th { background: #f2f2f2; }
   td.n, th.n { text-align: right; white-space: nowrap; }
@@ -39,7 +42,7 @@
 
 <div class="abstract">
 <h2>Abstract</h2>
-<p>Machine learning models often beat the random walk when forecasting 12-month inflation. Part of that gain needs no learning: at horizons shorter than a year, the monthly rates that will leave the 12-month window are already known, so part of the coming change is known today. I call this the base effect and build a benchmark, RW-B, that adds only this arithmetic to the random walk. In pseudo out-of-sample forecasts of US CPI inflation from 2000 to 2026 with the 126-series FRED-MD panel, under a design written down before the main run, RW-B alone is 20–35% more accurate than the random walk at 1 and 3 months. Gradient boosting is 15–42% more accurate than the random walk at those horizons, but against RW-B only 1 of 60 machine learning cells is significantly better, and a linear 12-lag autoregression is as accurate there. When the models forecast monthly rates instead, tree models gain 10–17% over RW-B in some periods with revised data, but in a real-time test with 317 historical FRED-MD vintages only 1 of 48 of these cells remains significant. A test for nested models shows that RW-B can be improved upon, but linear models do so nearly as often as trees, and LASSO and ridge with the same inputs match the trees at 1 and 3 months. The results are the same for PCE inflation and CPI less food. Most of machine learning’s measured edge over the random walk is the base effect, and comparisons of year-over-year inflation forecasts should include a benchmark that knows it.</p>
+<p>Machine learning models often beat the random walk when forecasting 12-month inflation. Part of that gain needs no learning: at horizons shorter than a year, the monthly rates that will leave the 12-month window are already known, so part of the coming change is known today. I call this the base effect and build a benchmark, RW-B, that adds only this arithmetic to the random walk. In pseudo out-of-sample forecasts of US CPI inflation from 2000 to 2026 with the 126-series FRED-MD panel, under a design written down before the main run, RW-B alone is 20–35% more accurate than the random walk at 1 and 3 months. Gradient boosting is 15–42% more accurate than the random walk at those horizons, but against RW-B only 1 of 60 machine learning cells is significantly better, and a linear 12-lag autoregression is as accurate there. When the models forecast monthly rates instead, tree models gain 10–17% over RW-B in some periods with revised data, but in a real-time test with 317 historical FRED-MD vintages only 1 of 48 of these cells remains significant. A test for nested models shows that RW-B can be improved upon, but linear models do so nearly as often as trees, and LASSO and ridge with the same inputs match the trees at 1 and 3 months. The results are the same for PCE inflation and CPI less food. A model confidence set never excludes RW-B, and in rolling windows the only significant gains over it come from the 2008–09 swing in inflation. Most of machine learning’s measured edge over the random walk is the base effect, and comparisons of year-over-year inflation forecasts should include a benchmark that knows it.</p>
 </div>
 
 <h2>1. Introduction</h2>
@@ -51,7 +54,7 @@
 <li>A benchmark, RW-B, that isolates the base effect with no estimation (Section 3).</li>
 <li>A pre-specified comparison on the full FRED-MD panel showing that the base effect accounts for almost all of machine learning’s gain over the random walk when the models forecast 12-month inflation directly, including a failed replication of an exploratory 12-month win (Sections 5.1–5.2).</li>
 <li>Evidence that the extra gain tree models show when they forecast monthly rates mostly disappears in real time (Sections 5.3–5.4).</li>
-<li>Evidence that what is left is mostly not nonlinearity: linear models with the same inputs, including LASSO and ridge, do about as well, also under a test for nested models (Section 5.5), and the results hold for another factor step and two other price indexes (Section 5.6).</li>
+<li>Evidence that what is left is mostly not nonlinearity: linear models with the same inputs, including LASSO and ridge, do about as well, also under a test for nested models (Section 5.5), and the results hold for another factor step, two other price indexes, a model confidence set and a test for changing rankings (Sections 5.6–5.7).</li>
 </ol>
 
 <h2>2. Related work</h2>
@@ -62,7 +65,7 @@
 <h3>2.3 Targets, horizons and the base effect</h3>
 <p>Studies differ in what they forecast. Atkeson and Ohanian (2001) and Stock and Watson (1999) forecast inflation over the next h periods. Medeiros et al. (2021) forecast monthly inflation and inflation accumulated over the next 3, 6 and 12 months, with a random walk that uses inflation over the past h months. These targets do not overlap with data that are already known, so the base effect does not arise. When the target is year-over-year inflation h &lt; 12 months ahead, the target window overlaps with months already observed, and a model that sees the last 12 monthly rates gains over a random walk without forecasting anything new. Iterated forecasts of monthly inflation, which Marcellino, Stock and Watson (2006) compared with direct forecasts, use this arithmetic automatically. Direct models of the 12-month rate, including the tree models here, have to learn it. Goulet Coulombe et al. (2021) proposed forecasting the path of monthly changes and adding it up, and Berben, Rasiawan and de Winter (2025) found that such path-average forecasts of Dutch year-on-year inflation are more accurate than direct ones, with a random walk for monthly inflation among their benchmarks. These approaches build the known months into the forecast, and Section 5.3 does the same. What I have not found is a study that measures how much of machine learning’s reported advantage over the year-on-year random walk this arithmetic explains; the RW-B benchmark of Section 3 is designed to do that.</p>
 <h3>2.4 Comparing forecasts</h3>
-<p>This paper uses the Diebold and Mariano (1995) test with Newey and West (1987) variance and a Holm (1979) correction. Several extensions are relevant. Clark and West (2007) adjust the test for nested models, Hansen, Lunde and Nason (2011) propose the model confidence set for comparing many models at once, Giacomini and White (2006) test conditional predictive ability, and Giacomini and Rossi (2010) and Rossi (2013) show how forecast rankings can change over time. Section 5.5 applies the Clark–West test; Section 6 returns to the others.</p>
+<p>This paper uses the Diebold and Mariano (1995) test with Newey and West (1987) variance and a Holm (1979) correction. Several extensions are relevant. Clark and West (2007) adjust the test for nested models, Hansen, Lunde and Nason (2011) propose the model confidence set for comparing many models at once, Giacomini and White (2006) test conditional predictive ability, and Giacomini and Rossi (2010) and Rossi (2013) show how forecast rankings can change over time. Section 5.5 applies the Clark–West test and Section 5.7 the model confidence set and the fluctuation test.</p>
 
 <h2>3. The base effect</h2>
 <p>Let m(t) be the monthly inflation rate and π(t) ≈ m(t−11) + … + m(t) the 12-month rate. Then h months ahead</p>
@@ -77,7 +80,7 @@
 <p>Before FRED-MD could be downloaded I ran the same code on an exploratory panel of 21 series from DBnomics (CPI and its components, producer prices, oil and natural gas, labour market, interest rates, M2, industrial production and exchange rates, through January 2025). Those runs shaped the design and are reported only as exploratory.</p>
 
 <h3>4.2 Models</h3>
-<table>
+<table class="split">
 <caption>Table 1. Models. The first ten are direct h-step forecasts of 12-month inflation and form the pre-specified comparison; the others were added later.</caption>
 <tr><th>Model</th><th>Type</th><th>Inputs</th></tr>
 <tr><td>RW</td><td>benchmark</td><td>π(t) (Atkeson and Ohanian, 2001)</td></tr>
@@ -98,7 +101,7 @@
 
 <h3>4.3 Forecasting and evaluation</h3>
 <p>Forecasts are pseudo out-of-sample with an expanding window: training starts in 1962, the first forecast origin is January 2000, and all models are refit every 3 months using only data available at the origin. Horizons are 1, 3, 6 and 12 months. Accuracy is the root mean squared error (RMSE) relative to a benchmark, reported for target months in 2000–07, 2008–19 and 2020–26. Differences are tested with the Diebold and Mariano (1995) test with Newey–West variance and h − 1 lags. In comparisons with RW-B, p-values are adjusted with the Holm (1979) correction across the models in each horizon and period (8 in the main comparison). A model counts as significantly better if its relative RMSE is below 1 and its adjusted p-value is below 0.05.</p>
-<p>The question, benchmarks, measures and model settings were written down (DESIGN.md in the repository) after the exploratory runs and before the FRED-MD run, and the FRED-MD run was done once. Nothing in it was changed after seeing the results. Sections 5.3–5.6 were added afterwards and are reported as such; Appendix A lists every experiment in the order it was run.</p>
+<p>The question, benchmarks, measures and model settings were written down (DESIGN.md in the repository) after the exploratory runs and before the FRED-MD run, and the FRED-MD run was done once. Nothing in it was changed after seeing the results. Sections 5.3–5.7 were added afterwards and are reported as such; Appendix A lists every experiment in the order it was run.</p>
 
 <h2>5. Results</h2>
 <h3>5.1 The base effect alone beats the random walk</h3>
@@ -251,6 +254,32 @@
 </table>
 <p>The base effect is the same for all three indexes: RW-B is 20–35% more accurate than the random walk at 1 and 3 months. Beyond it, machine learning adds even less than for CPI. For PCE and CPI less food no direct model is significantly better than RW-B in any cell; the one CPI exception, gradient boosting at 3 months after 2020, falls from 0.86 to 0.93 for both, and AR12 is again about as accurate as gradient boosting (0.86–0.92 after 2020 at 1–3 months). The monthly-rate models have 3 significant cells out of 48 for PCE and 2 for CPI less food, against 8 for headline CPI.</p>
 
+<h3>5.7 All models at once, and over time</h3>
+<p>The tests so far compare one model with RW-B in fixed periods. Two further checks drop those restrictions; both use the saved forecasts.</p>
+<p><b>Model confidence set.</b> The model confidence set of Hansen, Lunde and Nason (2011) is the set of models that cannot be distinguished from the best one. It is found by removing the worst model, one at a time, until the remaining models are statistically equal (here: squared loss, the Tmax statistic, a moving-block bootstrap with 12-month blocks and 2,000 draws, 10% level). It is computed for each horizon and period, with all 18 models on revised data and with the 11 models of the real-time run.</p>
+<table>
+<caption>Table 10. Number of the 12 horizon-and-period cells in which a model is in the 90% model confidence set. Revised data: 18 models; real time: the 11 models of Section 5.4 (– = not in that run).</caption>
+<tr><th>Model</th><th class="n">Revised</th><th class="n">Real time</th></tr>
+<tr><td>RW</td><td class="n">7</td><td class="n">9</td></tr>
+<tr><td>RW-B</td><td class="n">12</td><td class="n">12</td></tr>
+<tr><td>AR</td><td class="n">7</td><td class="n">–</td></tr>
+<tr><td>FAAR</td><td class="n">8</td><td class="n">9</td></tr>
+<tr><td>AVG</td><td class="n">10</td><td class="n">–</td></tr>
+<tr><td>AR12, AR-m</td><td class="n">12</td><td class="n">12</td></tr>
+<tr><td>GB, GB+F</td><td class="n">11</td><td class="n">11</td></tr>
+<tr><td>GB+X</td><td class="n">12</td><td class="n">–</td></tr>
+<tr><td>RF+F</td><td class="n">12</td><td class="n">12</td></tr>
+<tr><td>GB-m, GB-m+F, RF-m+F</td><td class="n">12</td><td class="n">12</td></tr>
+<tr><td>LASSO, Ridge, LASSO-m, Ridge-m</td><td class="n">12</td><td class="n">–</td></tr>
+</table>
+<p>The model confidence set never excludes RW-B: it is in the set in all 12 cells, with revised and real-time data, as are AR12 and AR-m. The plain random walk is excluded in 5 of the 12 revised cells, all at 1 and 3 months, and in 3 real-time cells. The sets are large, 12–18 of 18 models with revised data and 7–11 of 11 in real time, because with 70–144 forecasts per cell the differences among the better models are small relative to their noise. The data can tell the random walk apart from the best models at short horizons, but not RW-B.</p>
+<p><b>Fluctuation test.</b> The Giacomini and Rossi (2010) fluctuation test asks whether a model beats RW-B at some point in time, not just on average. It computes the Diebold–Mariano statistic in a rolling 60-month window over all 308 forecasts from 2000 to 2026, scaled by the full-sample Newey–West variance, and compares it with a two-sided 5% critical value for the whole path (3.21, simulated from the limiting distribution). Because the models here are estimated on an expanding window and some are nested, the test is an approximation.</p>
+<figure>
+<img src="figures/figure_fluctuation.png" alt="Figure 4" style="width:98%">
+<figcaption>Figure 4. Fluctuation test against RW-B: the Diebold–Mariano statistic in rolling 60-month windows, plotted at the last target month of each window. Above the shaded band means significantly better than RW-B at 5%, below it significantly worse. Revised data.</figcaption>
+</figure>
+<p>No model is ever significantly worse than RW-B, and at 12 months nothing is significant. All the significant gains come from windows that contain the 2008–09 episode, when 12-month CPI inflation fell from 5.5% in July 2008 to −2.0% in July 2009: they begin with windows ending between November 2008 and January 2010 and stop when those months leave the window, by the end of 2013. In these windows the monthly-rate random forest is significantly better than RW-B at 1, 3 and 6 months, and GB-m at 1 and 3 months; at 1 month AR12, AR-m and Ridge-m are significant as well. After 2020 every model rises towards the band but none crosses it. The extra gain from machine learning is therefore not spread over time: it is mostly one large swing in inflation, which a linear model also captures at 1 month.</p>
+
 <h2>6. Discussion and limitations</h2>
 <p>For US 12-month inflation, the headline “machine learning beats the random walk” is mostly the base effect. When the models forecast the 12-month rate directly, a benchmark that knows the base effect turns a large machine learning win into no significant gain, except in one cell where a linear model does equally well. Forecasting monthly rates gives the trees a 10–17% gain in some periods with revised data, but most of it is gone in real time. What survives is a modest improvement on RW-B that linear models with the same inputs largely share; the trees beat every linear model only at 3–12 months in 2000–07 with revised data. A random walk is the wrong benchmark at horizons below 12 months, and a fair benchmark costs one line of arithmetic.</p>
 <p>These results are consistent with Medeiros et al. (2021). Their targets do not overlap with known data, their sample ends in 2015, and their models forecast monthly inflation. When the models here forecast monthly inflation too, the random forest with factors is among the most accurate models before 2020, as in their paper. What this paper adds is that, for year-over-year inflation, a comparison with the plain random walk exaggerates machine learning’s advantage several times over, and that the advantage left after the base effect is small, concentrated in particular periods and mostly shared by linear models.</p>
@@ -258,14 +287,14 @@
 <ul>
 <li><b>Real-time data in one experiment.</b> Only Section 5.4 uses real-time vintages. It uses each vintage as published, including series that end a month early, but ignores the exact release day within the month, and GB+X, LASSO and ridge are not in it.</li>
 <li><b>Untuned models and plain factors.</b> The tree settings were never tuned, and the factors are 5 plain principal components; only the LASSO and ridge penalties are chosen by cross-validation, inside each training window. Targeted predictors, a data-driven number of factors or tuned trees might do better. I kept the settings fixed because tuning after seeing the results would be worse.</li>
-<li><b>Tests.</b> The Holm correction is applied across models within each horizon and period, not across all 12 cells. For the tree models the nesting behind the Clark–West test is only approximate. The fixed 2020 split does not test whether rankings change over time (Giacomini and Rossi, 2010), and a model confidence set (Hansen, Lunde and Nason, 2011) would compare all models at once.</li>
+<li><b>Tests.</b> The Holm correction is applied across models within each horizon and period, not across all 12 cells. For the tree models the nesting behind the Clark–West test is only approximate, and the fluctuation test is an approximation with an expanding window and nested models. With 70–144 forecasts per cell the model confidence set has little power to separate the better models.</li>
 <li><b>One country, no core index.</b> The Kazakhstan pilot came before the RW-B benchmark. FRED-MD has no core CPI or core PCE, so the price-index check uses CPI less food, which still includes energy.</li>
 </ul>
-<p>Next steps are: tests for changing rankings and for many models at once (Giacomini–Rossi, a model confidence set); targeted predictors, a data-driven number of factors and tuned models tested on a hold-out period; survey inflation expectations and neural networks; and the same base-effect test for Kazakhstan and the United Kingdom.</p>
+<p>Next steps are: targeted predictors, a data-driven number of factors and tuned models tested on a hold-out period; survey inflation expectations and neural networks; and the same base-effect test for Kazakhstan and the United Kingdom.</p>
 
 <h2>7. Conclusion</h2>
 <p>This paper asked whether machine learning forecasts US 12-month inflation better than simple models. Against the plain random walk it seems to: gradient boosting is 15–42% more accurate at 1 and 3 months. Most of that gain, however, comes from the base effect. Part of the coming change in 12-month inflation is known in advance, because the monthly rates that leave the 12-month window are already observed. A random walk that adds only this arithmetic, RW-B, is 20–35% more accurate than the plain random walk, and against RW-B no machine learning model is significantly better except gradient boosting at 3 months after 2020, where a linear autoregression does equally well.</p>
-<p>The conclusion holds in every further test: models that forecast monthly rates, real-time data from 317 historical vintages, a test for nested models, LASSO and ridge on the whole panel, the FRED-MD treatment of outliers and missing values, and the PCE and CPI-less-food indexes. RW-B can be improved upon, but mostly by using the recent monthly rates, which a linear model does nearly as well as machine learning, and the one setup in which the trees gained significantly, monthly rates with revised data, lost most of that gain in real time. The practical lesson is simple: when the target is year-over-year inflation and the horizon is shorter than a year, a forecast comparison should include a benchmark that knows the base effect. Without it, the measured advantage of machine learning is several times too large.</p>
+<p>The conclusion holds in every further test: models that forecast monthly rates, real-time data from 317 historical vintages, a test for nested models, LASSO and ridge on the whole panel, the FRED-MD treatment of outliers and missing values, the PCE and CPI-less-food indexes, a model confidence set and a test for changing rankings. The model confidence set never excludes RW-B, and the significant gains over it in rolling windows come from a single episode, the 2008–09 swing in inflation. RW-B can be improved upon, but mostly by using the recent monthly rates, which a linear model does nearly as well as machine learning, and the one setup in which the trees gained significantly, monthly rates with revised data, lost most of that gain in real time. The practical lesson is simple: when the target is year-over-year inflation and the horizon is shorter than a year, a forecast comparison should include a benchmark that knows the base effect. Without it, the measured advantage of machine learning is several times too large.</p>
 
 <h2>Code and data</h2>
 <p>All code is in Python and every number in this draft can be reproduced from the repository: <a href="https://github.com/romagoat10/us-inflation-ml">github.com/romagoat10/us-inflation-ml</a>. The pre-specified design is in DESIGN.md, every experiment is described in EXPERIMENTS.md, and the exploratory runs are kept in results/levels and results/change.</p>
@@ -308,10 +337,9 @@
 <li>Tibshirani, R. (1996). Regression shrinkage and selection via the lasso. <i>Journal of the Royal Statistical Society: Series B</i>, 58(1), 267–288.</li>
 </ol>
 
-<div style="break-before: page"></div>
 <h2>Appendix A. Order of the experiments</h2>
-<p>All experiments are listed in the order they were run, so the reader can see which results shaped the design and which tested it. Experiments 1–4 are exploratory. Experiment 5 was pre-specified and run once. Experiments 6–11 were added afterwards. Details are in EXPERIMENTS.md in the repository.</p>
-<table>
+<p>All experiments are listed in the order they were run, so the reader can see which results shaped the design and which tested it. Experiments 1–4 are exploratory. Experiment 5 was pre-specified and run once. Experiments 6–12 were added afterwards. Details are in EXPERIMENTS.md in the repository.</p>
+<table class="split">
 <caption>Table A1. Experiments in order.</caption>
 <tr><th>#</th><th>Experiment</th><th>Why</th><th>Main finding</th><th>Led to</th></tr>
 <tr><td>0</td><td>Kazakhstan pilot</td><td>First test of the idea</td><td>GB beats RW by 10–25%, but 1 of 24 comparisons is significant</td><td>Move to the US for more power</td></tr>
@@ -326,6 +354,7 @@
 <tr><td>9</td><td>PCE and CPI less food</td><td>Check that the result is not specific to headline CPI</td><td>Same base effect (RW-B 20–35% better than RW); no direct model beats RW-B; 2–3 of 48 monthly-rate cells significant</td><td>The finding holds across price indexes</td></tr>
 <tr><td>10</td><td>Clark–West test</td><td>The Diebold–Mariano test is too strict for nested models</td><td>More models beat RW-B, linear nearly as often as trees; trees beat the linear AR-m in 5 of 36 CPI cells (2000–07), 0 elsewhere</td><td>RW-B can be improved, but not mainly by machine learning</td></tr>
 <tr><td>11</td><td>LASSO and ridge</td><td>Is the trees’ edge nonlinearity or many inputs?</td><td>As accurate as the trees at 1–3 months; trees better only at 3–12 months in 2000–07; worse than RW-B at 6–12 months before 2020</td><td>The short-horizon gain is not nonlinearity</td></tr>
+<tr><td>12</td><td>Model confidence set and fluctuation test</td><td>Compare all models at once, and over time</td><td>RW-B in the 90% set in all 12 cells (revised and real time); significant gains only in windows with the 2008–09 swing</td><td>The ML gain is one episode, not a steady edge</td></tr>
 </table>
 
 </body>

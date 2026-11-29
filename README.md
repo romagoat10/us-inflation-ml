@@ -54,6 +54,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **11. LASSO and ridge on the whole panel: the short-horizon gain is not nonlinearity.** Linear models with all ~135 inputs (`lasso_ridge.py`, results in `results/fredmd_lasso_ridge_em/`) are as accurate as the trees at 1 and 3 months, and at 3 months after 2020 all four versions beat RW-B significantly. The trees beat them only at 3–12 months in 2000–07; at 6–12 months before 2020 LASSO and ridge are worse than RW-B.
 
+**12. All models at once, and over time.** A 90% model confidence set never excludes RW-B (all 12 cells, revised and real time), while the plain random walk is excluded in 5 of 12 revised cells. A fluctuation test (rolling 60-month windows) finds significant gains over RW-B only in windows containing the 2008–09 swing in inflation (`mcs_fluctuation.py`, results in `results/mcs_fluctuation/`).
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
@@ -182,10 +184,9 @@ Predicting the change from today fixes both, and is standard in the forecasting 
 
 ## Next steps
 
-1. Tests for changing rankings and many models at once (Giacomini–Rossi, model confidence set).
-2. Targeted predictors, a data-driven number of factors, and tuned models, tested on a hold-out period.
-3. Add survey inflation expectations (Michigan, SPF) and neural networks.
-4. Apply the base-effect benchmark to Kazakhstan and the UK to see if the finding holds in other economies.
+1. Targeted predictors, a data-driven number of factors, and tuned models, tested on a hold-out period.
+2. Add survey inflation expectations (Michigan, SPF) and neural networks.
+3. Apply the base-effect benchmark to Kazakhstan and the UK to see if the finding holds in other economies.
 
 ## Run it
 

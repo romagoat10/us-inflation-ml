@@ -126,11 +126,19 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - Trees beat LASSO-m/Ridge-m in 7 of 36 comparisons, all 2000–07 at 3–12 months; nowhere else. LASSO/ridge beat AR12/AR-m in only 1 of 48.
 - **Led to:** the short-horizon gain over RW-B is not nonlinearity; the trees' nonlinear edge is limited to 3–12 months in 2000–07 with revised data.
 
+## 12. Model confidence set and fluctuation test
+
+- **Why:** the earlier tests compare one model with RW-B in fixed periods. These compare all models at once (Hansen, Lunde and Nason, 2011) and look for changes over time (Giacomini and Rossi, 2010).
+- **What:** MCS at 90% for each horizon and period (squared loss, Tmax statistic, moving-block bootstrap with 12-month blocks, 2,000 draws), with all 18 revised-data models and the 11 real-time models. Fluctuation test against RW-B: DM statistic in rolling 60-month windows over 308 forecasts, scaled by the full-sample Newey-West variance; two-sided 5% critical value 3.21, simulated. Script: `mcs_fluctuation.py`, results in `results/mcs_fluctuation/`. No model is refit; runs in seconds.
+- **Found:**
+  - RW-B is in the MCS in all 12 cells, revised and real time, as are AR12 and AR-m. The plain RW is excluded in 5 of 12 revised cells (all at 1 and 3 months) and 3 real-time cells. Sets are large (12–18 of 18; 7–11 of 11).
+  - Fluctuation: no model is ever significantly worse than RW-B; nothing at 12 months. All significant gains come from windows containing 2008–09 (12-month CPI inflation 5.5% in July 2008, −2.0% in July 2009): RF-m+F at 1, 3, 6 months, GB-m at 1, 3, and AR12, AR-m, Ridge-m at 1 month. After 2020 models approach but never cross the band.
+- **Led to:** the ML gain over RW-B is one episode, not a steady edge, and at 1 month linear models share it.
+
 ---
 
 ## Next experiments (planned, not run yet)
 
-1. Tests for changing rankings and many models at once: Giacomini–Rossi, a model confidence set.
-2. A small neural network, tuned on a hold-out period before 2000.
-3. Core CPI and core PCE (not in FRED-MD; they would need separate BLS/BEA data).
-4. The same test for the UK and Kazakhstan.
+1. A small neural network, tuned on a hold-out period before 2000.
+2. Core CPI and core PCE (not in FRED-MD; they would need separate BLS/BEA data).
+3. The same test for the UK and Kazakhstan.
