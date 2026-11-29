@@ -107,11 +107,20 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - Monthly-rate models: 3 of 48 cells significant for PCE and 2 for CPI less food (8 for CPI).
 - **Led to:** the main finding does not depend on the price index; the small extra ML gain is weakest outside headline CPI.
 
+## 10. Robustness: a test for nested models (Clark–West)
+
+- **Why:** RW-B is a fixed linear combination of the last 12 monthly rates, so the linear AR12 and AR-m contain it exactly (and the trees approximately). The two-sided Diebold–Mariano test then rejects too rarely (Clark and West, 2007). This was the main weakness of the tests listed in the paper.
+- **What:** the one-sided Clark–West test against RW-B on every saved forecast (direct, monthly, three price indexes, real time), same Holm groups as before; also a direct DM test of the three monthly-rate tree models against the linear AR-m. Script: `clark_west.py`, results in `results/clark_west/`. No model is refit.
+- **Found:**
+  - Many more cells are significant, for linear and tree models alike. Monthly-rate setup, CPI: AR-m 6 of 12 cells, trees 26 of 36 (DM: 0 and 8). Many of the gains are small (as little as 1–6%).
+  - Trees vs AR-m: significantly better in 5 of 36 cells for CPI (all 2000–07, 3–12 months), 0 for PCE, CPI less food and real time.
+- **Led to:** RW-B can be improved upon, but mostly by using the monthly rates, which a linear model does as well. The main conclusion stands.
+
 ---
 
 ## Next experiments (planned, not run yet)
 
-1. Tests for nested models and changing rankings: Clark–West, Giacomini–Rossi, a model confidence set.
+1. Tests for changing rankings and many models at once: Giacomini–Rossi, a model confidence set.
 2. LASSO, ridge and a small neural network, tuned on a hold-out period before 2000.
 3. Core CPI and core PCE (not in FRED-MD; they would need separate BLS/BEA data).
 4. The same test for the UK and Kazakhstan.

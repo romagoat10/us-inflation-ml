@@ -1,0 +1,637 @@
+run,target,horizon,period,n,model,rel_RWB,p_dm2_holm,p_dm1_holm,p_cw_holm
+"direct, revised",CPI,1,2000-2007,95,AR,1.61,0.002,1.0,1.0
+"direct, revised",CPI,1,2000-2007,95,FAAR,1.51,0.012,1.0,1.0
+"direct, revised",CPI,1,2000-2007,95,AR12,0.94,0.719,0.575,0.031
+"direct, revised",CPI,1,2000-2007,95,GB,1.0,1.0,1.0,0.096
+"direct, revised",CPI,1,2000-2007,95,GB+X,0.96,1.0,1.0,0.031
+"direct, revised",CPI,1,2000-2007,95,GB+F,1.04,1.0,1.0,0.475
+"direct, revised",CPI,1,2000-2007,95,RF+F,1.05,1.0,1.0,1.0
+"direct, revised",CPI,1,2000-2007,95,AVG,1.26,0.051,1.0,1.0
+"direct, revised",CPI,1,2008-2019,144,AR,1.26,0.324,1.0,0.232
+"direct, revised",CPI,1,2008-2019,144,FAAR,1.32,0.432,1.0,0.232
+"direct, revised",CPI,1,2008-2019,144,AR12,0.9,0.991,0.661,0.069
+"direct, revised",CPI,1,2008-2019,144,GB,1.04,1.0,1.0,0.232
+"direct, revised",CPI,1,2008-2019,144,GB+X,0.97,1.0,1.0,0.031
+"direct, revised",CPI,1,2008-2019,144,GB+F,1.0,1.0,1.0,0.232
+"direct, revised",CPI,1,2008-2019,144,RF+F,1.08,1.0,1.0,0.232
+"direct, revised",CPI,1,2008-2019,144,AVG,1.05,1.0,1.0,0.096
+"direct, revised",CPI,1,2020-,69,AR,1.38,0.037,1.0,0.705
+"direct, revised",CPI,1,2020-,69,FAAR,1.66,0.291,1.0,0.705
+"direct, revised",CPI,1,2020-,69,AR12,0.87,0.271,0.155,0.004
+"direct, revised",CPI,1,2020-,69,GB,0.87,0.291,0.17,0.016
+"direct, revised",CPI,1,2020-,69,GB+X,0.94,0.972,1.0,0.097
+"direct, revised",CPI,1,2020-,69,GB+F,0.91,0.625,0.469,0.04
+"direct, revised",CPI,1,2020-,69,RF+F,1.0,0.993,1.0,0.312
+"direct, revised",CPI,1,2020-,69,AVG,1.09,0.702,1.0,0.705
+"direct, revised",CPI,3,2000-2007,93,AR,1.44,0.01,1.0,1.0
+"direct, revised",CPI,3,2000-2007,93,FAAR,1.34,0.241,1.0,1.0
+"direct, revised",CPI,3,2000-2007,93,AR12,0.94,1.0,1.0,0.166
+"direct, revised",CPI,3,2000-2007,93,GB,0.95,1.0,0.94,0.023
+"direct, revised",CPI,3,2000-2007,93,GB+X,1.0,1.0,1.0,0.131
+"direct, revised",CPI,3,2000-2007,93,GB+F,1.02,1.0,1.0,0.259
+"direct, revised",CPI,3,2000-2007,93,RF+F,1.06,1.0,1.0,0.971
+"direct, revised",CPI,3,2000-2007,93,AVG,1.19,0.241,1.0,1.0
+"direct, revised",CPI,3,2008-2019,144,AR,1.16,0.654,1.0,0.938
+"direct, revised",CPI,3,2008-2019,144,FAAR,1.29,1.0,1.0,1.0
+"direct, revised",CPI,3,2008-2019,144,AR12,1.01,1.0,1.0,0.667
+"direct, revised",CPI,3,2008-2019,144,GB,1.06,1.0,1.0,1.0
+"direct, revised",CPI,3,2008-2019,144,GB+X,1.03,1.0,1.0,0.667
+"direct, revised",CPI,3,2008-2019,144,GB+F,1.14,1.0,1.0,1.0
+"direct, revised",CPI,3,2008-2019,144,RF+F,1.11,1.0,1.0,1.0
+"direct, revised",CPI,3,2008-2019,144,AVG,1.06,1.0,1.0,1.0
+"direct, revised",CPI,3,2020-,71,AR,1.29,0.21,1.0,1.0
+"direct, revised",CPI,3,2020-,71,FAAR,1.8,0.539,1.0,1.0
+"direct, revised",CPI,3,2020-,71,AR12,0.86,0.21,0.105,0.021
+"direct, revised",CPI,3,2020-,71,GB,0.86,0.006,0.003,0.001
+"direct, revised",CPI,3,2020-,71,GB+X,1.11,0.574,1.0,1.0
+"direct, revised",CPI,3,2020-,71,GB+F,1.1,0.574,1.0,1.0
+"direct, revised",CPI,3,2020-,71,RF+F,1.06,0.574,1.0,1.0
+"direct, revised",CPI,3,2020-,71,AVG,1.14,0.361,1.0,1.0
+"direct, revised",CPI,6,2000-2007,90,AR,1.34,0.029,1.0,1.0
+"direct, revised",CPI,6,2000-2007,90,FAAR,1.22,0.662,1.0,1.0
+"direct, revised",CPI,6,2000-2007,90,AR12,1.03,1.0,1.0,0.646
+"direct, revised",CPI,6,2000-2007,90,GB,0.99,1.0,1.0,0.245
+"direct, revised",CPI,6,2000-2007,90,GB+X,0.98,1.0,1.0,0.103
+"direct, revised",CPI,6,2000-2007,90,GB+F,1.04,1.0,1.0,0.348
+"direct, revised",CPI,6,2000-2007,90,RF+F,1.01,1.0,1.0,0.448
+"direct, revised",CPI,6,2000-2007,90,AVG,1.12,0.896,1.0,1.0
+"direct, revised",CPI,6,2008-2019,144,AR,1.01,1.0,1.0,0.605
+"direct, revised",CPI,6,2008-2019,144,FAAR,1.25,1.0,1.0,1.0
+"direct, revised",CPI,6,2008-2019,144,AR12,1.08,1.0,1.0,1.0
+"direct, revised",CPI,6,2008-2019,144,GB,1.06,1.0,1.0,1.0
+"direct, revised",CPI,6,2008-2019,144,GB+X,0.99,1.0,1.0,0.49
+"direct, revised",CPI,6,2008-2019,144,GB+F,1.18,1.0,1.0,1.0
+"direct, revised",CPI,6,2008-2019,144,RF+F,1.15,1.0,1.0,1.0
+"direct, revised",CPI,6,2008-2019,144,AVG,1.03,1.0,1.0,1.0
+"direct, revised",CPI,6,2020-,74,AR,1.06,1.0,1.0,1.0
+"direct, revised",CPI,6,2020-,74,FAAR,1.5,1.0,1.0,1.0
+"direct, revised",CPI,6,2020-,74,AR12,0.85,0.324,0.162,0.094
+"direct, revised",CPI,6,2020-,74,GB,0.87,0.082,0.041,0.041
+"direct, revised",CPI,6,2020-,74,GB+X,1.11,1.0,1.0,1.0
+"direct, revised",CPI,6,2020-,74,GB+F,1.01,1.0,1.0,1.0
+"direct, revised",CPI,6,2020-,74,RF+F,1.05,1.0,1.0,1.0
+"direct, revised",CPI,6,2020-,74,AVG,1.01,1.0,1.0,1.0
+"direct, revised",CPI,12,2000-2007,84,AR,1.2,0.259,1.0,1.0
+"direct, revised",CPI,12,2000-2007,84,FAAR,1.19,1.0,1.0,1.0
+"direct, revised",CPI,12,2000-2007,84,AR12,1.18,0.318,1.0,1.0
+"direct, revised",CPI,12,2000-2007,84,GB,1.01,1.0,1.0,0.653
+"direct, revised",CPI,12,2000-2007,84,GB+X,0.92,1.0,1.0,0.02
+"direct, revised",CPI,12,2000-2007,84,GB+F,1.13,1.0,1.0,1.0
+"direct, revised",CPI,12,2000-2007,84,RF+F,0.98,1.0,1.0,0.666
+"direct, revised",CPI,12,2000-2007,84,AVG,1.1,1.0,1.0,1.0
+"direct, revised",CPI,12,2008-2019,144,AR,1.0,1.0,1.0,0.391
+"direct, revised",CPI,12,2008-2019,144,FAAR,1.34,1.0,1.0,0.621
+"direct, revised",CPI,12,2008-2019,144,AR12,1.14,1.0,1.0,0.621
+"direct, revised",CPI,12,2008-2019,144,GB,1.03,1.0,1.0,0.521
+"direct, revised",CPI,12,2008-2019,144,GB+X,0.97,1.0,1.0,0.211
+"direct, revised",CPI,12,2008-2019,144,GB+F,0.98,1.0,1.0,0.521
+"direct, revised",CPI,12,2008-2019,144,RF+F,0.96,1.0,1.0,0.521
+"direct, revised",CPI,12,2008-2019,144,AVG,0.94,1.0,0.67,0.066
+"direct, revised",CPI,12,2020-,80,AR,0.85,0.339,0.169,0.092
+"direct, revised",CPI,12,2020-,80,FAAR,1.06,0.766,0.617,0.108
+"direct, revised",CPI,12,2020-,80,AR12,0.82,0.295,0.148,0.092
+"direct, revised",CPI,12,2020-,80,GB,0.83,0.339,0.169,0.092
+"direct, revised",CPI,12,2020-,80,GB+X,0.89,0.603,0.302,0.108
+"direct, revised",CPI,12,2020-,80,GB+F,0.86,0.339,0.169,0.092
+"direct, revised",CPI,12,2020-,80,RF+F,0.92,0.603,0.302,0.108
+"direct, revised",CPI,12,2020-,80,AVG,0.84,0.295,0.148,0.092
+"direct, revised, EM factors",CPI,1,2000-2007,95,AR,1.61,0.002,1.0,1.0
+"direct, revised, EM factors",CPI,1,2000-2007,95,FAAR,1.52,0.013,1.0,1.0
+"direct, revised, EM factors",CPI,1,2000-2007,95,AR12,0.94,0.719,0.575,0.031
+"direct, revised, EM factors",CPI,1,2000-2007,95,GB,1.0,1.0,1.0,0.096
+"direct, revised, EM factors",CPI,1,2000-2007,95,GB+X,0.96,1.0,1.0,0.031
+"direct, revised, EM factors",CPI,1,2000-2007,95,GB+F,1.03,1.0,1.0,0.339
+"direct, revised, EM factors",CPI,1,2000-2007,95,RF+F,1.07,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,1,2000-2007,95,AVG,1.27,0.041,1.0,1.0
+"direct, revised, EM factors",CPI,1,2008-2019,144,AR,1.26,0.324,1.0,0.232
+"direct, revised, EM factors",CPI,1,2008-2019,144,FAAR,1.31,0.493,1.0,0.232
+"direct, revised, EM factors",CPI,1,2008-2019,144,AR12,0.9,0.991,0.661,0.069
+"direct, revised, EM factors",CPI,1,2008-2019,144,GB,1.04,1.0,1.0,0.232
+"direct, revised, EM factors",CPI,1,2008-2019,144,GB+X,0.97,1.0,1.0,0.031
+"direct, revised, EM factors",CPI,1,2008-2019,144,GB+F,1.04,1.0,1.0,0.232
+"direct, revised, EM factors",CPI,1,2008-2019,144,RF+F,1.07,1.0,1.0,0.232
+"direct, revised, EM factors",CPI,1,2008-2019,144,AVG,1.06,1.0,1.0,0.108
+"direct, revised, EM factors",CPI,1,2020-,69,AR,1.38,0.037,1.0,0.815
+"direct, revised, EM factors",CPI,1,2020-,69,FAAR,1.4,0.06,1.0,0.815
+"direct, revised, EM factors",CPI,1,2020-,69,AR12,0.87,0.232,0.155,0.004
+"direct, revised, EM factors",CPI,1,2020-,69,GB,0.87,0.243,0.17,0.016
+"direct, revised, EM factors",CPI,1,2020-,69,GB+X,0.94,0.972,1.0,0.097
+"direct, revised, EM factors",CPI,1,2020-,69,GB+F,0.92,0.662,0.497,0.034
+"direct, revised, EM factors",CPI,1,2020-,69,RF+F,0.98,0.972,1.0,0.176
+"direct, revised, EM factors",CPI,1,2020-,69,AVG,1.09,0.718,1.0,0.815
+"direct, revised, EM factors",CPI,3,2000-2007,93,AR,1.44,0.01,1.0,1.0
+"direct, revised, EM factors",CPI,3,2000-2007,93,FAAR,1.35,0.235,1.0,1.0
+"direct, revised, EM factors",CPI,3,2000-2007,93,AR12,0.94,1.0,1.0,0.166
+"direct, revised, EM factors",CPI,3,2000-2007,93,GB,0.95,1.0,0.94,0.023
+"direct, revised, EM factors",CPI,3,2000-2007,93,GB+X,1.0,1.0,1.0,0.131
+"direct, revised, EM factors",CPI,3,2000-2007,93,GB+F,1.01,1.0,1.0,0.166
+"direct, revised, EM factors",CPI,3,2000-2007,93,RF+F,1.04,1.0,1.0,0.619
+"direct, revised, EM factors",CPI,3,2000-2007,93,AVG,1.19,0.281,1.0,1.0
+"direct, revised, EM factors",CPI,3,2008-2019,144,AR,1.16,0.654,1.0,0.938
+"direct, revised, EM factors",CPI,3,2008-2019,144,FAAR,1.28,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,3,2008-2019,144,AR12,1.01,1.0,1.0,0.667
+"direct, revised, EM factors",CPI,3,2008-2019,144,GB,1.06,1.0,1.0,0.986
+"direct, revised, EM factors",CPI,3,2008-2019,144,GB+X,1.03,1.0,1.0,0.667
+"direct, revised, EM factors",CPI,3,2008-2019,144,GB+F,1.13,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,3,2008-2019,144,RF+F,1.1,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,3,2008-2019,144,AVG,1.05,1.0,1.0,0.986
+"direct, revised, EM factors",CPI,3,2020-,71,AR,1.29,0.18,1.0,1.0
+"direct, revised, EM factors",CPI,3,2020-,71,FAAR,1.41,0.118,1.0,1.0
+"direct, revised, EM factors",CPI,3,2020-,71,AR12,0.86,0.18,0.105,0.021
+"direct, revised, EM factors",CPI,3,2020-,71,GB,0.86,0.006,0.003,0.001
+"direct, revised, EM factors",CPI,3,2020-,71,GB+X,1.11,0.678,1.0,1.0
+"direct, revised, EM factors",CPI,3,2020-,71,GB+F,0.97,0.678,1.0,0.181
+"direct, revised, EM factors",CPI,3,2020-,71,RF+F,1.05,0.678,1.0,1.0
+"direct, revised, EM factors",CPI,3,2020-,71,AVG,1.1,0.678,1.0,1.0
+"direct, revised, EM factors",CPI,6,2000-2007,90,AR,1.34,0.029,1.0,1.0
+"direct, revised, EM factors",CPI,6,2000-2007,90,FAAR,1.23,0.711,1.0,1.0
+"direct, revised, EM factors",CPI,6,2000-2007,90,AR12,1.03,1.0,1.0,0.646
+"direct, revised, EM factors",CPI,6,2000-2007,90,GB,0.99,1.0,1.0,0.245
+"direct, revised, EM factors",CPI,6,2000-2007,90,GB+X,0.98,1.0,1.0,0.103
+"direct, revised, EM factors",CPI,6,2000-2007,90,GB+F,1.04,1.0,1.0,0.444
+"direct, revised, EM factors",CPI,6,2000-2007,90,RF+F,1.01,1.0,1.0,0.461
+"direct, revised, EM factors",CPI,6,2000-2007,90,AVG,1.13,0.853,1.0,1.0
+"direct, revised, EM factors",CPI,6,2008-2019,144,AR,1.01,1.0,1.0,0.605
+"direct, revised, EM factors",CPI,6,2008-2019,144,FAAR,1.24,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2008-2019,144,AR12,1.08,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2008-2019,144,GB,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2008-2019,144,GB+X,0.99,1.0,1.0,0.49
+"direct, revised, EM factors",CPI,6,2008-2019,144,GB+F,1.16,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2008-2019,144,RF+F,1.14,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2008-2019,144,AVG,1.02,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2020-,74,AR,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2020-,74,FAAR,1.15,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2020-,74,AR12,0.85,0.324,0.162,0.094
+"direct, revised, EM factors",CPI,6,2020-,74,GB,0.87,0.082,0.041,0.041
+"direct, revised, EM factors",CPI,6,2020-,74,GB+X,1.11,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2020-,74,GB+F,0.96,1.0,0.993,0.311
+"direct, revised, EM factors",CPI,6,2020-,74,RF+F,1.04,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,6,2020-,74,AVG,0.99,1.0,1.0,0.882
+"direct, revised, EM factors",CPI,12,2000-2007,84,AR,1.2,0.259,1.0,1.0
+"direct, revised, EM factors",CPI,12,2000-2007,84,FAAR,1.19,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,12,2000-2007,84,AR12,1.18,0.318,1.0,1.0
+"direct, revised, EM factors",CPI,12,2000-2007,84,GB,1.01,1.0,1.0,0.653
+"direct, revised, EM factors",CPI,12,2000-2007,84,GB+X,0.92,1.0,1.0,0.02
+"direct, revised, EM factors",CPI,12,2000-2007,84,GB+F,1.12,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,12,2000-2007,84,RF+F,1.01,1.0,1.0,0.888
+"direct, revised, EM factors",CPI,12,2000-2007,84,AVG,1.11,1.0,1.0,1.0
+"direct, revised, EM factors",CPI,12,2008-2019,144,AR,1.0,1.0,1.0,0.391
+"direct, revised, EM factors",CPI,12,2008-2019,144,FAAR,1.31,1.0,1.0,0.621
+"direct, revised, EM factors",CPI,12,2008-2019,144,AR12,1.14,1.0,1.0,0.621
+"direct, revised, EM factors",CPI,12,2008-2019,144,GB,1.03,1.0,1.0,0.492
+"direct, revised, EM factors",CPI,12,2008-2019,144,GB+X,0.97,1.0,1.0,0.211
+"direct, revised, EM factors",CPI,12,2008-2019,144,GB+F,0.96,1.0,1.0,0.492
+"direct, revised, EM factors",CPI,12,2008-2019,144,RF+F,0.95,1.0,1.0,0.492
+"direct, revised, EM factors",CPI,12,2008-2019,144,AVG,0.93,1.0,0.644,0.054
+"direct, revised, EM factors",CPI,12,2020-,80,AR,0.85,0.339,0.169,0.098
+"direct, revised, EM factors",CPI,12,2020-,80,FAAR,0.88,0.537,0.268,0.098
+"direct, revised, EM factors",CPI,12,2020-,80,AR12,0.82,0.279,0.14,0.092
+"direct, revised, EM factors",CPI,12,2020-,80,GB,0.83,0.339,0.169,0.092
+"direct, revised, EM factors",CPI,12,2020-,80,GB+X,0.89,0.537,0.268,0.098
+"direct, revised, EM factors",CPI,12,2020-,80,GB+F,0.86,0.401,0.2,0.098
+"direct, revised, EM factors",CPI,12,2020-,80,RF+F,0.91,0.537,0.268,0.098
+"direct, revised, EM factors",CPI,12,2020-,80,AVG,0.84,0.279,0.14,0.092
+"monthly, revised",CPI,1,2000-2007,95,AR-m,0.94,0.219,0.11,0.004
+"monthly, revised",CPI,1,2000-2007,95,GB-m,0.9,0.019,0.01,0.0
+"monthly, revised",CPI,1,2000-2007,95,GB-m+F,0.93,0.219,0.11,0.0
+"monthly, revised",CPI,1,2000-2007,95,RF-m+F,0.88,0.0,0.0,0.0
+"monthly, revised",CPI,1,2008-2019,144,AR-m,0.89,0.369,0.185,0.015
+"monthly, revised",CPI,1,2008-2019,144,GB-m,0.91,0.369,0.185,0.007
+"monthly, revised",CPI,1,2008-2019,144,GB-m+F,0.89,0.369,0.185,0.015
+"monthly, revised",CPI,1,2008-2019,144,RF-m+F,0.89,0.101,0.05,0.001
+"monthly, revised",CPI,1,2020-,69,AR-m,0.87,0.135,0.067,0.003
+"monthly, revised",CPI,1,2020-,69,GB-m,0.88,0.135,0.067,0.004
+"monthly, revised",CPI,1,2020-,69,GB-m+F,0.94,0.307,0.153,0.011
+"monthly, revised",CPI,1,2020-,69,RF-m+F,0.88,0.122,0.061,0.006
+"monthly, revised",CPI,3,2000-2007,93,AR-m,0.93,0.288,0.144,0.024
+"monthly, revised",CPI,3,2000-2007,93,GB-m,0.83,0.002,0.001,0.0
+"monthly, revised",CPI,3,2000-2007,93,GB-m+F,0.87,0.006,0.003,0.0
+"monthly, revised",CPI,3,2000-2007,93,RF-m+F,0.88,0.002,0.001,0.0
+"monthly, revised",CPI,3,2008-2019,144,AR-m,1.0,1.0,0.794,0.109
+"monthly, revised",CPI,3,2008-2019,144,GB-m,0.94,0.653,0.326,0.023
+"monthly, revised",CPI,3,2008-2019,144,GB-m+F,0.97,1.0,0.794,0.116
+"monthly, revised",CPI,3,2008-2019,144,RF-m+F,0.92,0.38,0.19,0.023
+"monthly, revised",CPI,3,2020-,71,AR-m,0.86,0.073,0.036,0.004
+"monthly, revised",CPI,3,2020-,71,GB-m,0.87,0.073,0.036,0.004
+"monthly, revised",CPI,3,2020-,71,GB-m+F,0.87,0.027,0.014,0.001
+"monthly, revised",CPI,3,2020-,71,RF-m+F,0.88,0.039,0.019,0.002
+"monthly, revised",CPI,6,2000-2007,90,AR-m,1.01,0.861,0.57,0.142
+"monthly, revised",CPI,6,2000-2007,90,GB-m,0.87,0.059,0.029,0.002
+"monthly, revised",CPI,6,2000-2007,90,GB-m+F,0.92,0.691,0.345,0.002
+"monthly, revised",CPI,6,2000-2007,90,RF-m+F,0.86,0.003,0.001,0.001
+"monthly, revised",CPI,6,2008-2019,144,AR-m,1.05,0.713,0.845,0.238
+"monthly, revised",CPI,6,2008-2019,144,GB-m,0.94,0.713,0.357,0.033
+"monthly, revised",CPI,6,2008-2019,144,GB-m+F,0.97,0.772,0.772,0.238
+"monthly, revised",CPI,6,2008-2019,144,RF-m+F,0.89,0.204,0.102,0.011
+"monthly, revised",CPI,6,2020-,74,AR-m,0.85,0.174,0.087,0.047
+"monthly, revised",CPI,6,2020-,74,GB-m,0.84,0.232,0.116,0.047
+"monthly, revised",CPI,6,2020-,74,GB-m+F,0.87,0.232,0.116,0.047
+"monthly, revised",CPI,6,2020-,74,RF-m+F,0.89,0.232,0.116,0.047
+"monthly, revised",CPI,12,2000-2007,84,AR-m,1.17,0.246,1.0,0.556
+"monthly, revised",CPI,12,2000-2007,84,GB-m,0.98,1.0,1.0,0.226
+"monthly, revised",CPI,12,2000-2007,84,GB-m+F,1.16,1.0,1.0,0.556
+"monthly, revised",CPI,12,2000-2007,84,RF-m+F,0.96,1.0,1.0,0.226
+"monthly, revised",CPI,12,2008-2019,144,AR-m,1.1,0.535,1.0,0.237
+"monthly, revised",CPI,12,2008-2019,144,GB-m,0.97,1.0,1.0,0.098
+"monthly, revised",CPI,12,2008-2019,144,GB-m+F,0.96,1.0,1.0,0.098
+"monthly, revised",CPI,12,2008-2019,144,RF-m+F,0.85,0.234,0.117,0.022
+"monthly, revised",CPI,12,2020-,80,AR-m,0.82,0.149,0.074,0.05
+"monthly, revised",CPI,12,2020-,80,GB-m,0.79,0.224,0.112,0.05
+"monthly, revised",CPI,12,2020-,80,GB-m+F,0.81,0.224,0.112,0.05
+"monthly, revised",CPI,12,2020-,80,RF-m+F,0.84,0.224,0.112,0.05
+"direct, revised, EM factors",PCE,1,2000-2007,95,AR,1.63,0.0,1.0,1.0
+"direct, revised, EM factors",PCE,1,2000-2007,95,FAAR,1.57,0.002,1.0,1.0
+"direct, revised, EM factors",PCE,1,2000-2007,95,AR12,0.94,0.686,0.69,0.014
+"direct, revised, EM factors",PCE,1,2000-2007,95,GB,1.06,0.475,1.0,1.0
+"direct, revised, EM factors",PCE,1,2000-2007,95,GB+X,1.04,0.764,1.0,0.499
+"direct, revised, EM factors",PCE,1,2000-2007,95,GB+F,1.04,0.764,1.0,1.0
+"direct, revised, EM factors",PCE,1,2000-2007,95,RF+F,1.1,0.686,1.0,1.0
+"direct, revised, EM factors",PCE,1,2000-2007,95,AVG,1.29,0.015,1.0,1.0
+"direct, revised, EM factors",PCE,1,2008-2019,144,AR,1.23,0.352,1.0,0.107
+"direct, revised, EM factors",PCE,1,2008-2019,144,FAAR,1.26,0.85,1.0,0.123
+"direct, revised, EM factors",PCE,1,2008-2019,144,AR12,0.89,0.85,0.489,0.052
+"direct, revised, EM factors",PCE,1,2008-2019,144,GB,1.01,1.0,1.0,0.123
+"direct, revised, EM factors",PCE,1,2008-2019,144,GB+X,0.95,1.0,1.0,0.012
+"direct, revised, EM factors",PCE,1,2008-2019,144,GB+F,1.0,1.0,1.0,0.123
+"direct, revised, EM factors",PCE,1,2008-2019,144,RF+F,1.06,1.0,1.0,0.123
+"direct, revised, EM factors",PCE,1,2008-2019,144,AVG,1.03,1.0,1.0,0.107
+"direct, revised, EM factors",PCE,1,2020-,81,AR,1.3,0.029,1.0,0.663
+"direct, revised, EM factors",PCE,1,2020-,81,FAAR,1.34,0.073,1.0,0.486
+"direct, revised, EM factors",PCE,1,2020-,81,AR12,0.92,0.611,0.427,0.007
+"direct, revised, EM factors",PCE,1,2020-,81,GB,0.91,0.194,0.129,0.003
+"direct, revised, EM factors",PCE,1,2020-,81,GB+X,0.99,0.897,1.0,0.033
+"direct, revised, EM factors",PCE,1,2020-,81,GB+F,0.94,0.611,0.427,0.008
+"direct, revised, EM factors",PCE,1,2020-,81,RF+F,0.95,0.659,0.824,0.023
+"direct, revised, EM factors",PCE,1,2020-,81,AVG,1.07,0.611,1.0,0.486
+"direct, revised, EM factors",PCE,3,2000-2007,93,AR,1.51,0.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2000-2007,93,FAAR,1.44,0.016,1.0,1.0
+"direct, revised, EM factors",PCE,3,2000-2007,93,AR12,0.97,1.0,1.0,0.267
+"direct, revised, EM factors",PCE,3,2000-2007,93,GB,1.01,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2000-2007,93,GB+X,1.02,1.0,1.0,0.514
+"direct, revised, EM factors",PCE,3,2000-2007,93,GB+F,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2000-2007,93,RF+F,1.08,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2000-2007,93,AVG,1.25,0.019,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,AR,1.14,0.73,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,FAAR,1.22,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,AR12,1.02,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,GB,1.09,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,GB+X,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,GB+F,1.19,0.923,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,RF+F,1.13,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2008-2019,144,AVG,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,3,2020-,81,AR,1.21,0.29,1.0,1.0
+"direct, revised, EM factors",PCE,3,2020-,81,FAAR,1.36,0.29,1.0,1.0
+"direct, revised, EM factors",PCE,3,2020-,81,AR12,0.87,0.29,0.16,0.028
+"direct, revised, EM factors",PCE,3,2020-,81,GB,0.93,0.441,0.309,0.029
+"direct, revised, EM factors",PCE,3,2020-,81,GB+X,1.11,0.634,1.0,1.0
+"direct, revised, EM factors",PCE,3,2020-,81,GB+F,1.01,1.0,1.0,0.451
+"direct, revised, EM factors",PCE,3,2020-,81,RF+F,1.02,1.0,1.0,0.595
+"direct, revised, EM factors",PCE,3,2020-,81,AVG,1.08,0.634,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,AR,1.42,0.012,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,FAAR,1.35,0.042,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,AR12,1.11,0.534,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,GB,1.05,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,GB+X,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,GB+F,1.13,0.534,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,RF+F,1.07,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2000-2007,90,AVG,1.21,0.123,1.0,1.0
+"direct, revised, EM factors",PCE,6,2008-2019,144,AR,1.01,1.0,1.0,0.749
+"direct, revised, EM factors",PCE,6,2008-2019,144,FAAR,1.18,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2008-2019,144,AR12,1.11,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2008-2019,144,GB,1.08,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2008-2019,144,GB+X,1.01,1.0,1.0,0.749
+"direct, revised, EM factors",PCE,6,2008-2019,144,GB+F,1.22,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2008-2019,144,RF+F,1.21,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2008-2019,144,AVG,1.05,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2020-,81,AR,1.0,1.0,1.0,0.904
+"direct, revised, EM factors",PCE,6,2020-,81,FAAR,1.09,1.0,1.0,0.904
+"direct, revised, EM factors",PCE,6,2020-,81,AR12,0.82,0.31,0.155,0.083
+"direct, revised, EM factors",PCE,6,2020-,81,GB,0.97,1.0,1.0,0.688
+"direct, revised, EM factors",PCE,6,2020-,81,GB+X,1.22,0.323,1.0,1.0
+"direct, revised, EM factors",PCE,6,2020-,81,GB+F,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2020-,81,RF+F,1.05,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,6,2020-,81,AVG,1.01,1.0,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,AR,1.27,0.085,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,FAAR,1.28,0.268,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,AR12,1.27,0.029,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,GB,1.21,0.718,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,GB+X,0.95,0.753,1.0,0.11
+"direct, revised, EM factors",PCE,12,2000-2007,84,GB+F,1.26,0.618,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,RF+F,1.1,0.753,1.0,1.0
+"direct, revised, EM factors",PCE,12,2000-2007,84,AVG,1.2,0.618,1.0,1.0
+"direct, revised, EM factors",PCE,12,2008-2019,144,AR,1.03,1.0,1.0,0.612
+"direct, revised, EM factors",PCE,12,2008-2019,144,FAAR,1.26,1.0,1.0,0.942
+"direct, revised, EM factors",PCE,12,2008-2019,144,AR12,1.2,1.0,1.0,0.942
+"direct, revised, EM factors",PCE,12,2008-2019,144,GB,1.02,1.0,1.0,0.612
+"direct, revised, EM factors",PCE,12,2008-2019,144,GB+X,0.92,1.0,0.582,0.138
+"direct, revised, EM factors",PCE,12,2008-2019,144,GB+F,0.97,1.0,1.0,0.436
+"direct, revised, EM factors",PCE,12,2008-2019,144,RF+F,0.98,1.0,1.0,0.612
+"direct, revised, EM factors",PCE,12,2008-2019,144,AVG,0.95,1.0,0.62,0.041
+"direct, revised, EM factors",PCE,12,2020-,81,AR,0.83,0.289,0.145,0.095
+"direct, revised, EM factors",PCE,12,2020-,81,FAAR,0.84,0.422,0.211,0.107
+"direct, revised, EM factors",PCE,12,2020-,81,AR12,0.82,0.272,0.136,0.092
+"direct, revised, EM factors",PCE,12,2020-,81,GB,0.91,1.0,0.502,0.226
+"direct, revised, EM factors",PCE,12,2020-,81,GB+X,1.04,1.0,0.679,0.423
+"direct, revised, EM factors",PCE,12,2020-,81,GB+F,0.93,1.0,0.601,0.291
+"direct, revised, EM factors",PCE,12,2020-,81,RF+F,0.95,1.0,0.601,0.291
+"direct, revised, EM factors",PCE,12,2020-,81,AVG,0.86,0.314,0.157,0.107
+"monthly, revised",PCE,1,2000-2007,95,AR-m,0.94,0.488,0.244,0.003
+"monthly, revised",PCE,1,2000-2007,95,GB-m,0.97,0.488,0.244,0.003
+"monthly, revised",PCE,1,2000-2007,95,GB-m+F,0.97,0.488,0.244,0.0
+"monthly, revised",PCE,1,2000-2007,95,RF-m+F,0.92,0.007,0.003,0.0
+"monthly, revised",PCE,1,2008-2019,144,AR-m,0.89,0.186,0.093,0.012
+"monthly, revised",PCE,1,2008-2019,144,GB-m,0.92,0.111,0.056,0.0
+"monthly, revised",PCE,1,2008-2019,144,GB-m+F,0.91,0.251,0.126,0.016
+"monthly, revised",PCE,1,2008-2019,144,RF-m+F,0.93,0.07,0.035,0.0
+"monthly, revised",PCE,1,2020-,81,AR-m,0.92,0.313,0.156,0.004
+"monthly, revised",PCE,1,2020-,81,GB-m,0.92,0.313,0.156,0.004
+"monthly, revised",PCE,1,2020-,81,GB-m+F,0.92,0.313,0.156,0.004
+"monthly, revised",PCE,1,2020-,81,RF-m+F,0.88,0.017,0.009,0.001
+"monthly, revised",PCE,3,2000-2007,93,AR-m,0.96,0.585,0.293,0.029
+"monthly, revised",PCE,3,2000-2007,93,GB-m,0.95,0.585,0.293,0.012
+"monthly, revised",PCE,3,2000-2007,93,GB-m+F,0.96,0.585,0.293,0.012
+"monthly, revised",PCE,3,2000-2007,93,RF-m+F,0.91,0.033,0.016,0.001
+"monthly, revised",PCE,3,2008-2019,144,AR-m,1.0,1.0,0.958,0.173
+"monthly, revised",PCE,3,2008-2019,144,GB-m,0.93,0.42,0.21,0.016
+"monthly, revised",PCE,3,2008-2019,144,GB-m+F,1.03,1.0,0.958,0.18
+"monthly, revised",PCE,3,2008-2019,144,RF-m+F,0.93,0.42,0.21,0.02
+"monthly, revised",PCE,3,2020-,81,AR-m,0.87,0.163,0.081,0.008
+"monthly, revised",PCE,3,2020-,81,GB-m,0.9,0.179,0.089,0.008
+"monthly, revised",PCE,3,2020-,81,GB-m+F,0.93,0.179,0.089,0.004
+"monthly, revised",PCE,3,2020-,81,RF-m+F,0.91,0.179,0.089,0.008
+"monthly, revised",PCE,6,2000-2007,90,AR-m,1.09,0.589,1.0,0.372
+"monthly, revised",PCE,6,2000-2007,90,GB-m,1.0,1.0,1.0,0.244
+"monthly, revised",PCE,6,2000-2007,90,GB-m+F,0.99,1.0,1.0,0.244
+"monthly, revised",PCE,6,2000-2007,90,RF-m+F,0.93,0.618,0.412,0.125
+"monthly, revised",PCE,6,2008-2019,144,AR-m,1.07,0.546,1.0,0.573
+"monthly, revised",PCE,6,2008-2019,144,GB-m,0.92,0.546,0.273,0.063
+"monthly, revised",PCE,6,2008-2019,144,GB-m+F,1.05,0.666,1.0,0.573
+"monthly, revised",PCE,6,2008-2019,144,RF-m+F,0.91,0.289,0.145,0.032
+"monthly, revised",PCE,6,2020-,81,AR-m,0.82,0.148,0.074,0.039
+"monthly, revised",PCE,6,2020-,81,GB-m,0.86,0.225,0.113,0.039
+"monthly, revised",PCE,6,2020-,81,GB-m+F,0.9,0.392,0.196,0.039
+"monthly, revised",PCE,6,2020-,81,RF-m+F,0.9,0.392,0.196,0.039
+"monthly, revised",PCE,12,2000-2007,84,AR-m,1.26,0.018,1.0,1.0
+"monthly, revised",PCE,12,2000-2007,84,GB-m,1.08,1.0,1.0,1.0
+"monthly, revised",PCE,12,2000-2007,84,GB-m+F,1.14,1.0,1.0,1.0
+"monthly, revised",PCE,12,2000-2007,84,RF-m+F,1.03,1.0,1.0,1.0
+"monthly, revised",PCE,12,2008-2019,144,AR-m,1.16,0.507,1.0,0.592
+"monthly, revised",PCE,12,2008-2019,144,GB-m,0.94,0.882,0.661,0.174
+"monthly, revised",PCE,12,2008-2019,144,GB-m+F,1.01,0.882,1.0,0.174
+"monthly, revised",PCE,12,2008-2019,144,RF-m+F,0.87,0.507,0.253,0.099
+"monthly, revised",PCE,12,2020-,81,AR-m,0.82,0.131,0.066,0.045
+"monthly, revised",PCE,12,2020-,81,GB-m,0.84,0.253,0.127,0.047
+"monthly, revised",PCE,12,2020-,81,GB-m+F,0.85,0.253,0.127,0.047
+"monthly, revised",PCE,12,2020-,81,RF-m+F,0.88,0.253,0.127,0.047
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,AR,1.6,0.001,1.0,1.0
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,FAAR,1.51,0.009,1.0,1.0
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,AR12,0.97,1.0,1.0,0.145
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,GB,1.04,0.795,1.0,0.802
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,GB+X,0.99,1.0,1.0,0.161
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,GB+F,1.03,1.0,1.0,0.802
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,RF+F,1.11,0.795,1.0,1.0
+"direct, revised, EM factors",CPI less food,1,2000-2007,95,AVG,1.27,0.018,1.0,1.0
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,AR,1.24,0.47,1.0,0.111
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,FAAR,1.27,0.674,1.0,0.111
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,AR12,0.88,0.939,0.626,0.082
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,GB,1.04,1.0,1.0,0.111
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,GB+X,0.99,1.0,1.0,0.02
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,GB+F,1.03,1.0,1.0,0.111
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,RF+F,1.07,1.0,1.0,0.111
+"direct, revised, EM factors",CPI less food,1,2008-2019,144,AVG,1.07,1.0,1.0,0.085
+"direct, revised, EM factors",CPI less food,1,2020-,69,AR,1.37,0.079,1.0,0.593
+"direct, revised, EM factors",CPI less food,1,2020-,69,FAAR,1.37,0.137,1.0,0.593
+"direct, revised, EM factors",CPI less food,1,2020-,69,AR12,0.86,0.321,0.214,0.009
+"direct, revised, EM factors",CPI less food,1,2020-,69,GB,0.93,1.0,1.0,0.195
+"direct, revised, EM factors",CPI less food,1,2020-,69,GB+X,0.93,1.0,1.0,0.12
+"direct, revised, EM factors",CPI less food,1,2020-,69,GB+F,0.93,1.0,1.0,0.131
+"direct, revised, EM factors",CPI less food,1,2020-,69,RF+F,0.99,1.0,1.0,0.297
+"direct, revised, EM factors",CPI less food,1,2020-,69,AVG,1.09,1.0,1.0,0.593
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,AR,1.5,0.003,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,FAAR,1.41,0.046,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,AR12,1.03,0.789,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,GB,1.09,0.714,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,GB+X,1.08,0.789,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,GB+F,1.07,0.789,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,RF+F,1.1,0.714,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2000-2007,93,AVG,1.24,0.076,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,AR,1.15,0.878,1.0,0.678
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,FAAR,1.22,1.0,1.0,0.889
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,AR12,1.01,1.0,1.0,0.665
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,GB,1.04,1.0,1.0,0.655
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,GB+X,1.05,1.0,1.0,0.678
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,GB+F,1.11,1.0,1.0,0.889
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,RF+F,1.1,1.0,1.0,0.889
+"direct, revised, EM factors",CPI less food,3,2008-2019,144,AVG,1.04,1.0,1.0,0.678
+"direct, revised, EM factors",CPI less food,3,2020-,71,AR,1.3,0.292,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2020-,71,FAAR,1.37,0.224,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2020-,71,AR12,0.87,0.292,0.167,0.033
+"direct, revised, EM factors",CPI less food,3,2020-,71,GB,0.93,0.93,0.651,0.086
+"direct, revised, EM factors",CPI less food,3,2020-,71,GB+X,1.01,1.0,1.0,0.413
+"direct, revised, EM factors",CPI less food,3,2020-,71,GB+F,0.96,1.0,1.0,0.136
+"direct, revised, EM factors",CPI less food,3,2020-,71,RF+F,1.03,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,3,2020-,71,AVG,1.09,0.969,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,AR,1.4,0.057,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,FAAR,1.28,0.179,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,AR12,1.08,0.611,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,GB,1.22,0.41,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,GB+X,1.09,0.611,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,GB+F,1.17,0.433,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,RF+F,1.11,0.611,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2000-2007,90,AVG,1.22,0.206,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,AR,1.02,1.0,1.0,0.547
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,FAAR,1.16,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,AR12,1.08,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,GB,0.98,1.0,1.0,0.365
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,GB+X,0.97,1.0,1.0,0.149
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,GB+F,1.09,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,RF+F,1.16,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2008-2019,144,AVG,0.99,1.0,1.0,0.547
+"direct, revised, EM factors",CPI less food,6,2020-,74,AR,1.06,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2020-,74,FAAR,1.12,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2020-,74,AR12,0.86,0.558,0.279,0.147
+"direct, revised, EM factors",CPI less food,6,2020-,74,GB,0.88,0.22,0.11,0.056
+"direct, revised, EM factors",CPI less food,6,2020-,74,GB+X,1.08,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2020-,74,GB+F,0.95,1.0,1.0,0.367
+"direct, revised, EM factors",CPI less food,6,2020-,74,RF+F,1.03,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,6,2020-,74,AVG,0.98,1.0,1.0,0.715
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,AR,1.18,0.399,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,FAAR,1.14,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,AR12,1.17,0.371,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,GB,1.26,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,GB+X,0.95,1.0,1.0,0.195
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,GB+F,1.26,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,RF+F,1.12,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2000-2007,84,AVG,1.16,1.0,1.0,1.0
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,AR,1.0,1.0,1.0,0.25
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,FAAR,1.21,1.0,1.0,0.519
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,AR12,1.1,0.966,1.0,0.519
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,GB,0.93,1.0,0.965,0.094
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,GB+X,0.91,0.966,0.483,0.043
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,GB+F,0.88,0.966,0.483,0.034
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,RF+F,0.97,1.0,1.0,0.25
+"direct, revised, EM factors",CPI less food,12,2008-2019,144,AVG,0.91,0.486,0.243,0.018
+"direct, revised, EM factors",CPI less food,12,2020-,80,AR,0.84,0.451,0.225,0.15
+"direct, revised, EM factors",CPI less food,12,2020-,80,FAAR,0.86,0.55,0.275,0.15
+"direct, revised, EM factors",CPI less food,12,2020-,80,AR12,0.82,0.451,0.225,0.133
+"direct, revised, EM factors",CPI less food,12,2020-,80,GB,0.81,0.55,0.275,0.15
+"direct, revised, EM factors",CPI less food,12,2020-,80,GB+X,0.88,0.55,0.275,0.15
+"direct, revised, EM factors",CPI less food,12,2020-,80,GB+F,0.84,0.55,0.275,0.15
+"direct, revised, EM factors",CPI less food,12,2020-,80,RF+F,0.88,0.55,0.275,0.15
+"direct, revised, EM factors",CPI less food,12,2020-,80,AVG,0.81,0.451,0.225,0.15
+"monthly, revised",CPI less food,1,2000-2007,95,AR-m,0.97,0.676,0.338,0.016
+"monthly, revised",CPI less food,1,2000-2007,95,GB-m,0.95,0.282,0.141,0.001
+"monthly, revised",CPI less food,1,2000-2007,95,GB-m+F,0.96,0.676,0.338,0.002
+"monthly, revised",CPI less food,1,2000-2007,95,RF-m+F,0.93,0.004,0.002,0.0
+"monthly, revised",CPI less food,1,2008-2019,144,AR-m,0.88,0.222,0.111,0.017
+"monthly, revised",CPI less food,1,2008-2019,144,GB-m,0.88,0.218,0.109,0.005
+"monthly, revised",CPI less food,1,2008-2019,144,GB-m+F,0.87,0.222,0.111,0.018
+"monthly, revised",CPI less food,1,2008-2019,144,RF-m+F,0.89,0.055,0.028,0.0
+"monthly, revised",CPI less food,1,2020-,69,AR-m,0.87,0.196,0.098,0.006
+"monthly, revised",CPI less food,1,2020-,69,GB-m,0.93,0.478,0.239,0.014
+"monthly, revised",CPI less food,1,2020-,69,GB-m+F,0.87,0.228,0.114,0.014
+"monthly, revised",CPI less food,1,2020-,69,RF-m+F,0.86,0.158,0.079,0.014
+"monthly, revised",CPI less food,3,2000-2007,93,AR-m,1.02,0.987,0.597,0.163
+"monthly, revised",CPI less food,3,2000-2007,93,GB-m,0.95,0.752,0.376,0.009
+"monthly, revised",CPI less food,3,2000-2007,93,GB-m+F,0.97,0.987,0.494,0.018
+"monthly, revised",CPI less food,3,2000-2007,93,RF-m+F,0.95,0.752,0.376,0.018
+"monthly, revised",CPI less food,3,2008-2019,144,AR-m,0.99,1.0,0.599,0.116
+"monthly, revised",CPI less food,3,2008-2019,144,GB-m,0.9,0.334,0.167,0.017
+"monthly, revised",CPI less food,3,2008-2019,144,GB-m+F,0.95,1.0,0.599,0.116
+"monthly, revised",CPI less food,3,2008-2019,144,RF-m+F,0.91,0.282,0.141,0.017
+"monthly, revised",CPI less food,3,2020-,71,AR-m,0.87,0.141,0.07,0.013
+"monthly, revised",CPI less food,3,2020-,71,GB-m,0.91,0.222,0.111,0.014
+"monthly, revised",CPI less food,3,2020-,71,GB-m+F,0.86,0.038,0.019,0.002
+"monthly, revised",CPI less food,3,2020-,71,RF-m+F,0.89,0.141,0.07,0.014
+"monthly, revised",CPI less food,6,2000-2007,90,AR-m,1.06,1.0,1.0,0.335
+"monthly, revised",CPI less food,6,2000-2007,90,GB-m,1.0,1.0,1.0,0.129
+"monthly, revised",CPI less food,6,2000-2007,90,GB-m+F,0.99,1.0,1.0,0.041
+"monthly, revised",CPI less food,6,2000-2007,90,RF-m+F,0.96,1.0,0.986,0.091
+"monthly, revised",CPI less food,6,2008-2019,144,AR-m,1.04,0.783,0.804,0.187
+"monthly, revised",CPI less food,6,2008-2019,144,GB-m,0.89,0.277,0.139,0.032
+"monthly, revised",CPI less food,6,2008-2019,144,GB-m+F,0.93,0.783,0.474,0.087
+"monthly, revised",CPI less food,6,2008-2019,144,RF-m+F,0.88,0.141,0.07,0.009
+"monthly, revised",CPI less food,6,2020-,74,AR-m,0.85,0.247,0.124,0.053
+"monthly, revised",CPI less food,6,2020-,74,GB-m,0.83,0.247,0.124,0.041
+"monthly, revised",CPI less food,6,2020-,74,GB-m+F,0.85,0.247,0.124,0.053
+"monthly, revised",CPI less food,6,2020-,74,RF-m+F,0.9,0.247,0.124,0.065
+"monthly, revised",CPI less food,12,2000-2007,84,AR-m,1.15,0.285,1.0,1.0
+"monthly, revised",CPI less food,12,2000-2007,84,GB-m,1.14,0.848,1.0,1.0
+"monthly, revised",CPI less food,12,2000-2007,84,GB-m+F,1.22,0.832,1.0,1.0
+"monthly, revised",CPI less food,12,2000-2007,84,RF-m+F,1.09,0.848,1.0,1.0
+"monthly, revised",CPI less food,12,2008-2019,144,AR-m,1.06,0.595,0.851,0.176
+"monthly, revised",CPI less food,12,2008-2019,144,GB-m,0.89,0.53,0.265,0.054
+"monthly, revised",CPI less food,12,2008-2019,144,GB-m+F,0.94,0.595,0.442,0.041
+"monthly, revised",CPI less food,12,2008-2019,144,RF-m+F,0.83,0.232,0.116,0.034
+"monthly, revised",CPI less food,12,2020-,80,AR-m,0.82,0.217,0.109,0.065
+"monthly, revised",CPI less food,12,2020-,80,GB-m,0.78,0.341,0.17,0.078
+"monthly, revised",CPI less food,12,2020-,80,GB-m+F,0.8,0.341,0.17,0.078
+"monthly, revised",CPI less food,12,2020-,80,RF-m+F,0.84,0.341,0.17,0.078
+real time,CPI,1,2000-2007,95,AR12,0.97,1.0,1.0,0.075
+real time,CPI,1,2000-2007,95,FAAR,1.38,0.015,1.0,0.926
+real time,CPI,1,2000-2007,95,GB,1.05,0.559,1.0,0.926
+real time,CPI,1,2000-2007,95,GB+F,1.05,0.831,1.0,0.926
+real time,CPI,1,2000-2007,95,RF+F,1.04,1.0,1.0,0.739
+real time,CPI,1,2000-2007,95,AR-m,0.97,1.0,1.0,0.075
+real time,CPI,1,2000-2007,95,GB-m,0.98,1.0,1.0,0.05
+real time,CPI,1,2000-2007,95,GB-m+F,0.96,0.831,0.554,0.004
+real time,CPI,1,2000-2007,95,RF-m+F,0.93,0.014,0.007,0.0
+real time,CPI,1,2008-2019,144,AR12,0.92,1.0,0.75,0.072
+real time,CPI,1,2008-2019,144,FAAR,1.25,0.851,1.0,0.1
+real time,CPI,1,2008-2019,144,GB,1.05,1.0,1.0,0.146
+real time,CPI,1,2008-2019,144,GB+F,1.02,1.0,1.0,0.146
+real time,CPI,1,2008-2019,144,RF+F,1.1,1.0,1.0,0.262
+real time,CPI,1,2008-2019,144,AR-m,0.92,1.0,0.725,0.072
+real time,CPI,1,2008-2019,144,GB-m,0.93,1.0,0.725,0.01
+real time,CPI,1,2008-2019,144,GB-m+F,0.93,1.0,0.75,0.072
+real time,CPI,1,2008-2019,144,RF-m+F,0.91,0.394,0.197,0.007
+real time,CPI,1,2020-,69,AR12,0.89,0.282,0.169,0.007
+real time,CPI,1,2020-,69,FAAR,1.3,0.159,0.99,0.17
+real time,CPI,1,2020-,69,GB,0.89,0.253,0.148,0.006
+real time,CPI,1,2020-,69,GB+F,0.93,0.366,0.274,0.013
+real time,CPI,1,2020-,69,RF+F,0.97,0.643,0.643,0.077
+real time,CPI,1,2020-,69,AR-m,0.89,0.3,0.188,0.008
+real time,CPI,1,2020-,69,GB-m,0.87,0.134,0.067,0.002
+real time,CPI,1,2020-,69,GB-m+F,0.92,0.3,0.188,0.008
+real time,CPI,1,2020-,69,RF-m+F,0.89,0.18,0.103,0.008
+real time,CPI,3,2000-2007,93,AR12,1.0,1.0,1.0,0.431
+real time,CPI,3,2000-2007,93,FAAR,1.27,0.644,1.0,0.59
+real time,CPI,3,2000-2007,93,GB,1.02,1.0,1.0,0.431
+real time,CPI,3,2000-2007,93,GB+F,1.03,1.0,1.0,0.431
+real time,CPI,3,2000-2007,93,RF+F,1.01,1.0,1.0,0.431
+real time,CPI,3,2000-2007,93,AR-m,0.99,1.0,1.0,0.431
+real time,CPI,3,2000-2007,93,GB-m,0.97,1.0,1.0,0.035
+real time,CPI,3,2000-2007,93,GB-m+F,0.97,1.0,1.0,0.017
+real time,CPI,3,2000-2007,93,RF-m+F,0.96,1.0,0.854,0.059
+real time,CPI,3,2008-2019,144,AR12,1.03,1.0,1.0,0.723
+real time,CPI,3,2008-2019,144,FAAR,1.24,1.0,1.0,1.0
+real time,CPI,3,2008-2019,144,GB,1.06,1.0,1.0,0.811
+real time,CPI,3,2008-2019,144,GB+F,1.1,1.0,1.0,1.0
+real time,CPI,3,2008-2019,144,RF+F,1.15,1.0,1.0,1.0
+real time,CPI,3,2008-2019,144,AR-m,1.01,1.0,1.0,0.656
+real time,CPI,3,2008-2019,144,GB-m,0.95,1.0,1.0,0.08
+real time,CPI,3,2008-2019,144,GB-m+F,0.97,1.0,1.0,0.546
+real time,CPI,3,2008-2019,144,RF-m+F,0.92,0.782,0.391,0.059
+real time,CPI,3,2020-,71,AR12,0.88,0.264,0.165,0.037
+real time,CPI,3,2020-,71,FAAR,1.37,0.18,1.0,0.704
+real time,CPI,3,2020-,71,GB,0.87,0.005,0.003,0.0
+real time,CPI,3,2020-,71,GB+F,1.05,0.794,1.0,0.482
+real time,CPI,3,2020-,71,RF+F,1.03,0.794,1.0,0.704
+real time,CPI,3,2020-,71,AR-m,0.88,0.264,0.165,0.037
+real time,CPI,3,2020-,71,GB-m,0.85,0.18,0.095,0.008
+real time,CPI,3,2020-,71,GB-m+F,0.89,0.18,0.099,0.008
+real time,CPI,3,2020-,71,RF-m+F,0.91,0.18,0.099,0.009
+real time,CPI,6,2000-2007,90,AR12,1.1,0.57,1.0,1.0
+real time,CPI,6,2000-2007,90,FAAR,1.17,1.0,1.0,1.0
+real time,CPI,6,2000-2007,90,GB,1.07,1.0,1.0,0.678
+real time,CPI,6,2000-2007,90,GB+F,1.07,1.0,1.0,0.714
+real time,CPI,6,2000-2007,90,RF+F,1.02,1.0,1.0,0.714
+real time,CPI,6,2000-2007,90,AR-m,1.08,1.0,1.0,1.0
+real time,CPI,6,2000-2007,90,GB-m,1.03,1.0,1.0,0.714
+real time,CPI,6,2000-2007,90,GB-m+F,1.05,1.0,1.0,0.714
+real time,CPI,6,2000-2007,90,RF-m+F,0.96,1.0,1.0,0.225
+real time,CPI,6,2008-2019,144,AR12,1.07,1.0,1.0,1.0
+real time,CPI,6,2008-2019,144,FAAR,1.21,1.0,1.0,1.0
+real time,CPI,6,2008-2019,144,GB,1.06,0.62,1.0,1.0
+real time,CPI,6,2008-2019,144,GB+F,1.13,1.0,1.0,1.0
+real time,CPI,6,2008-2019,144,RF+F,1.19,1.0,1.0,1.0
+real time,CPI,6,2008-2019,144,AR-m,1.05,1.0,1.0,1.0
+real time,CPI,6,2008-2019,144,GB-m,0.95,1.0,1.0,0.15
+real time,CPI,6,2008-2019,144,GB-m+F,0.98,1.0,1.0,0.736
+real time,CPI,6,2008-2019,144,RF-m+F,0.9,0.62,0.31,0.048
+real time,CPI,6,2020-,74,AR12,0.87,0.442,0.221,0.112
+real time,CPI,6,2020-,74,FAAR,1.16,0.639,1.0,0.658
+real time,CPI,6,2020-,74,GB,0.9,0.121,0.06,0.02
+real time,CPI,6,2020-,74,GB+F,0.97,0.803,0.95,0.316
+real time,CPI,6,2020-,74,RF+F,1.04,0.803,1.0,0.658
+real time,CPI,6,2020-,74,AR-m,0.87,0.442,0.221,0.112
+real time,CPI,6,2020-,74,GB-m,0.84,0.288,0.144,0.057
+real time,CPI,6,2020-,74,GB-m+F,0.88,0.442,0.221,0.112
+real time,CPI,6,2020-,74,RF-m+F,0.91,0.489,0.244,0.115
+real time,CPI,12,2000-2007,84,AR12,1.21,0.013,1.0,1.0
+real time,CPI,12,2000-2007,84,FAAR,1.19,1.0,1.0,1.0
+real time,CPI,12,2000-2007,84,GB,1.11,1.0,1.0,1.0
+real time,CPI,12,2000-2007,84,GB+F,1.12,1.0,1.0,1.0
+real time,CPI,12,2000-2007,84,RF+F,1.03,1.0,1.0,1.0
+real time,CPI,12,2000-2007,84,AR-m,1.19,0.021,1.0,1.0
+real time,CPI,12,2000-2007,84,GB-m,1.11,1.0,1.0,1.0
+real time,CPI,12,2000-2007,84,GB-m+F,1.23,1.0,1.0,1.0
+real time,CPI,12,2000-2007,84,RF-m+F,1.08,1.0,1.0,1.0
+real time,CPI,12,2008-2019,144,AR12,1.13,1.0,1.0,0.646
+real time,CPI,12,2008-2019,144,FAAR,1.3,1.0,1.0,0.646
+real time,CPI,12,2008-2019,144,GB,1.0,1.0,1.0,0.347
+real time,CPI,12,2008-2019,144,GB+F,0.95,1.0,1.0,0.367
+real time,CPI,12,2008-2019,144,RF+F,1.0,1.0,1.0,0.545
+real time,CPI,12,2008-2019,144,AR-m,1.1,1.0,1.0,0.646
+real time,CPI,12,2008-2019,144,GB-m,0.97,1.0,1.0,0.193
+real time,CPI,12,2008-2019,144,GB-m+F,0.92,1.0,1.0,0.126
+real time,CPI,12,2008-2019,144,RF-m+F,0.84,0.501,0.25,0.05
+real time,CPI,12,2020-,80,AR12,0.82,0.341,0.17,0.088
+real time,CPI,12,2020-,80,FAAR,0.89,0.44,0.22,0.088
+real time,CPI,12,2020-,80,GB,0.83,0.341,0.17,0.088
+real time,CPI,12,2020-,80,GB+F,0.86,0.341,0.17,0.088
+real time,CPI,12,2020-,80,RF+F,0.92,0.44,0.22,0.088
+real time,CPI,12,2020-,80,AR-m,0.83,0.341,0.17,0.088
+real time,CPI,12,2020-,80,GB-m,0.77,0.341,0.17,0.088
+real time,CPI,12,2020-,80,GB-m+F,0.8,0.341,0.17,0.088
+real time,CPI,12,2020-,80,RF-m+F,0.84,0.341,0.17,0.088

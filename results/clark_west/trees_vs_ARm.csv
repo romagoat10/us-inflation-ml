@@ -1,0 +1,145 @@
+run,horizon,period,model,rel_ARm,p_holm
+"monthly, revised, CPI",1,2000-2007,GB-m,0.96,0.39
+"monthly, revised, CPI",1,2000-2007,GB-m+F,0.99,0.919
+"monthly, revised, CPI",1,2000-2007,RF-m+F,0.94,0.19
+"monthly, revised, CPI",1,2008-2019,GB-m,1.02,1.0
+"monthly, revised, CPI",1,2008-2019,GB-m+F,1.0,1.0
+"monthly, revised, CPI",1,2008-2019,RF-m+F,1.0,1.0
+"monthly, revised, CPI",1,2020-,GB-m,1.01,1.0
+"monthly, revised, CPI",1,2020-,GB-m+F,1.08,0.62
+"monthly, revised, CPI",1,2020-,RF-m+F,1.0,1.0
+"monthly, revised, CPI",3,2000-2007,GB-m,0.89,0.039
+"monthly, revised, CPI",3,2000-2007,GB-m+F,0.93,0.516
+"monthly, revised, CPI",3,2000-2007,RF-m+F,0.94,0.516
+"monthly, revised, CPI",3,2008-2019,GB-m,0.94,0.277
+"monthly, revised, CPI",3,2008-2019,GB-m+F,0.97,0.739
+"monthly, revised, CPI",3,2008-2019,RF-m+F,0.92,0.149
+"monthly, revised, CPI",3,2020-,GB-m,1.01,1.0
+"monthly, revised, CPI",3,2020-,GB-m+F,1.01,1.0
+"monthly, revised, CPI",3,2020-,RF-m+F,1.02,1.0
+"monthly, revised, CPI",6,2000-2007,GB-m,0.86,0.017
+"monthly, revised, CPI",6,2000-2007,GB-m+F,0.91,0.266
+"monthly, revised, CPI",6,2000-2007,RF-m+F,0.85,0.017
+"monthly, revised, CPI",6,2008-2019,GB-m,0.9,0.265
+"monthly, revised, CPI",6,2008-2019,GB-m+F,0.92,0.462
+"monthly, revised, CPI",6,2008-2019,RF-m+F,0.85,0.163
+"monthly, revised, CPI",6,2020-,GB-m,1.0,1.0
+"monthly, revised, CPI",6,2020-,GB-m+F,1.03,1.0
+"monthly, revised, CPI",6,2020-,RF-m+F,1.05,1.0
+"monthly, revised, CPI",12,2000-2007,GB-m,0.84,0.009
+"monthly, revised, CPI",12,2000-2007,GB-m+F,0.99,0.968
+"monthly, revised, CPI",12,2000-2007,RF-m+F,0.83,0.001
+"monthly, revised, CPI",12,2008-2019,GB-m,0.88,0.315
+"monthly, revised, CPI",12,2008-2019,GB-m+F,0.87,0.315
+"monthly, revised, CPI",12,2008-2019,RF-m+F,0.77,0.21
+"monthly, revised, CPI",12,2020-,GB-m,0.96,1.0
+"monthly, revised, CPI",12,2020-,GB-m+F,0.99,1.0
+"monthly, revised, CPI",12,2020-,RF-m+F,1.02,1.0
+"monthly, revised, PCE",1,2000-2007,GB-m,1.03,1.0
+"monthly, revised, PCE",1,2000-2007,GB-m+F,1.02,1.0
+"monthly, revised, PCE",1,2000-2007,RF-m+F,0.98,1.0
+"monthly, revised, PCE",1,2008-2019,GB-m,1.04,1.0
+"monthly, revised, PCE",1,2008-2019,GB-m+F,1.03,1.0
+"monthly, revised, PCE",1,2008-2019,RF-m+F,1.05,1.0
+"monthly, revised, PCE",1,2020-,GB-m,1.0,1.0
+"monthly, revised, PCE",1,2020-,GB-m+F,1.0,1.0
+"monthly, revised, PCE",1,2020-,RF-m+F,0.96,0.757
+"monthly, revised, PCE",3,2000-2007,GB-m,0.99,1.0
+"monthly, revised, PCE",3,2000-2007,GB-m+F,0.99,1.0
+"monthly, revised, PCE",3,2000-2007,RF-m+F,0.94,0.874
+"monthly, revised, PCE",3,2008-2019,GB-m,0.94,0.537
+"monthly, revised, PCE",3,2008-2019,GB-m+F,1.03,0.694
+"monthly, revised, PCE",3,2008-2019,RF-m+F,0.93,0.537
+"monthly, revised, PCE",3,2020-,GB-m,1.04,0.735
+"monthly, revised, PCE",3,2020-,GB-m+F,1.07,0.735
+"monthly, revised, PCE",3,2020-,RF-m+F,1.05,0.735
+"monthly, revised, PCE",6,2000-2007,GB-m,0.91,0.463
+"monthly, revised, PCE",6,2000-2007,GB-m+F,0.9,0.463
+"monthly, revised, PCE",6,2000-2007,RF-m+F,0.85,0.144
+"monthly, revised, PCE",6,2008-2019,GB-m,0.86,0.259
+"monthly, revised, PCE",6,2008-2019,GB-m+F,0.97,0.706
+"monthly, revised, PCE",6,2008-2019,RF-m+F,0.85,0.237
+"monthly, revised, PCE",6,2020-,GB-m,1.04,0.514
+"monthly, revised, PCE",6,2020-,GB-m+F,1.1,0.514
+"monthly, revised, PCE",6,2020-,RF-m+F,1.1,0.514
+"monthly, revised, PCE",12,2000-2007,GB-m,0.86,0.279
+"monthly, revised, PCE",12,2000-2007,GB-m+F,0.9,0.421
+"monthly, revised, PCE",12,2000-2007,RF-m+F,0.82,0.08
+"monthly, revised, PCE",12,2008-2019,GB-m,0.81,0.315
+"monthly, revised, PCE",12,2008-2019,GB-m+F,0.87,0.315
+"monthly, revised, PCE",12,2008-2019,RF-m+F,0.76,0.314
+"monthly, revised, PCE",12,2020-,GB-m,1.02,1.0
+"monthly, revised, PCE",12,2020-,GB-m+F,1.03,1.0
+"monthly, revised, PCE",12,2020-,RF-m+F,1.07,1.0
+"monthly, revised, CPI less food",1,2000-2007,GB-m,0.98,0.987
+"monthly, revised, CPI less food",1,2000-2007,GB-m+F,1.0,0.987
+"monthly, revised, CPI less food",1,2000-2007,RF-m+F,0.96,0.503
+"monthly, revised, CPI less food",1,2008-2019,GB-m,1.01,1.0
+"monthly, revised, CPI less food",1,2008-2019,GB-m+F,0.99,1.0
+"monthly, revised, CPI less food",1,2008-2019,RF-m+F,1.02,1.0
+"monthly, revised, CPI less food",1,2020-,GB-m,1.07,0.911
+"monthly, revised, CPI less food",1,2020-,GB-m+F,1.01,1.0
+"monthly, revised, CPI less food",1,2020-,RF-m+F,0.99,1.0
+"monthly, revised, CPI less food",3,2000-2007,GB-m,0.93,0.411
+"monthly, revised, CPI less food",3,2000-2007,GB-m+F,0.95,0.411
+"monthly, revised, CPI less food",3,2000-2007,RF-m+F,0.93,0.411
+"monthly, revised, CPI less food",3,2008-2019,GB-m,0.91,0.23
+"monthly, revised, CPI less food",3,2008-2019,GB-m+F,0.96,0.55
+"monthly, revised, CPI less food",3,2008-2019,RF-m+F,0.92,0.23
+"monthly, revised, CPI less food",3,2020-,GB-m,1.04,1.0
+"monthly, revised, CPI less food",3,2020-,GB-m+F,0.98,1.0
+"monthly, revised, CPI less food",3,2020-,RF-m+F,1.02,1.0
+"monthly, revised, CPI less food",6,2000-2007,GB-m,0.94,0.728
+"monthly, revised, CPI less food",6,2000-2007,GB-m+F,0.93,0.728
+"monthly, revised, CPI less food",6,2000-2007,RF-m+F,0.91,0.234
+"monthly, revised, CPI less food",6,2008-2019,GB-m,0.86,0.186
+"monthly, revised, CPI less food",6,2008-2019,GB-m+F,0.9,0.283
+"monthly, revised, CPI less food",6,2008-2019,RF-m+F,0.85,0.155
+"monthly, revised, CPI less food",6,2020-,GB-m,0.97,1.0
+"monthly, revised, CPI less food",6,2020-,GB-m+F,1.0,1.0
+"monthly, revised, CPI less food",6,2020-,RF-m+F,1.06,1.0
+"monthly, revised, CPI less food",12,2000-2007,GB-m,0.99,1.0
+"monthly, revised, CPI less food",12,2000-2007,GB-m+F,1.06,1.0
+"monthly, revised, CPI less food",12,2000-2007,RF-m+F,0.94,1.0
+"monthly, revised, CPI less food",12,2008-2019,GB-m,0.84,0.226
+"monthly, revised, CPI less food",12,2008-2019,GB-m+F,0.88,0.262
+"monthly, revised, CPI less food",12,2008-2019,RF-m+F,0.78,0.205
+"monthly, revised, CPI less food",12,2020-,GB-m,0.95,1.0
+"monthly, revised, CPI less food",12,2020-,GB-m+F,0.97,1.0
+"monthly, revised, CPI less food",12,2020-,RF-m+F,1.02,1.0
+"monthly, real time, CPI",1,2000-2007,GB-m,1.01,1.0
+"monthly, real time, CPI",1,2000-2007,GB-m+F,0.99,1.0
+"monthly, real time, CPI",1,2000-2007,RF-m+F,0.96,0.344
+"monthly, real time, CPI",1,2008-2019,GB-m,1.02,1.0
+"monthly, real time, CPI",1,2008-2019,GB-m+F,1.01,1.0
+"monthly, real time, CPI",1,2008-2019,RF-m+F,0.98,1.0
+"monthly, real time, CPI",1,2020-,GB-m,0.98,1.0
+"monthly, real time, CPI",1,2020-,GB-m+F,1.03,1.0
+"monthly, real time, CPI",1,2020-,RF-m+F,1.0,1.0
+"monthly, real time, CPI",3,2000-2007,GB-m,0.98,1.0
+"monthly, real time, CPI",3,2000-2007,GB-m+F,0.99,1.0
+"monthly, real time, CPI",3,2000-2007,RF-m+F,0.97,1.0
+"monthly, real time, CPI",3,2008-2019,GB-m,0.94,0.174
+"monthly, real time, CPI",3,2008-2019,GB-m+F,0.95,0.45
+"monthly, real time, CPI",3,2008-2019,RF-m+F,0.91,0.059
+"monthly, real time, CPI",3,2020-,GB-m,0.96,1.0
+"monthly, real time, CPI",3,2020-,GB-m+F,1.0,1.0
+"monthly, real time, CPI",3,2020-,RF-m+F,1.03,1.0
+"monthly, real time, CPI",6,2000-2007,GB-m,0.96,0.979
+"monthly, real time, CPI",6,2000-2007,GB-m+F,0.97,0.979
+"monthly, real time, CPI",6,2000-2007,RF-m+F,0.89,0.135
+"monthly, real time, CPI",6,2008-2019,GB-m,0.91,0.317
+"monthly, real time, CPI",6,2008-2019,GB-m+F,0.93,0.379
+"monthly, real time, CPI",6,2008-2019,RF-m+F,0.86,0.15
+"monthly, real time, CPI",6,2020-,GB-m,0.96,1.0
+"monthly, real time, CPI",6,2020-,GB-m+F,1.02,1.0
+"monthly, real time, CPI",6,2020-,RF-m+F,1.05,1.0
+"monthly, real time, CPI",12,2000-2007,GB-m,0.94,0.887
+"monthly, real time, CPI",12,2000-2007,GB-m+F,1.03,0.887
+"monthly, real time, CPI",12,2000-2007,RF-m+F,0.91,0.538
+"monthly, real time, CPI",12,2008-2019,GB-m,0.88,0.325
+"monthly, real time, CPI",12,2008-2019,GB-m+F,0.84,0.325
+"monthly, real time, CPI",12,2008-2019,RF-m+F,0.76,0.173
+"monthly, real time, CPI",12,2020-,GB-m,0.93,1.0
+"monthly, real time, CPI",12,2020-,GB-m+F,0.97,1.0
+"monthly, real time, CPI",12,2020-,RF-m+F,1.01,1.0

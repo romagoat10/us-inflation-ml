@@ -1,0 +1,9 @@
+run,target,linear_cells,linear_dm2,linear_dm1,linear_cw,trees_cells,trees_dm2,trees_dm1,trees_cw
+"direct, revised",CPI,12,0,0,3,48,1,2,8
+"direct, revised, EM factors",CPI,12,0,0,3,48,1,2,8
+"monthly, revised",CPI,12,0,1,6,36,8,10,26
+"direct, revised, EM factors",PCE,12,0,0,3,48,0,0,6
+"monthly, revised",PCE,12,0,0,7,36,3,4,24
+"direct, revised, EM factors",CPI less food,12,0,0,2,48,0,0,3
+"monthly, revised",CPI less food,12,0,0,4,36,2,3,23
+real time,CPI,24,0,0,4,72,2,2,17

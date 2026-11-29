@@ -50,7 +50,9 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **9. Other price indexes: same result.** With the PCE price index or CPI less food as the target (`$env:US_PRICE = "PCEPI"` or `"CPIULFSL"`), RW-B is again 20–35% better than the random walk at 1 and 3 months, no direct model is significantly better than RW-B, and only 2–3 of 48 monthly-rate cells are significant (8 for CPI).
 
-**Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain when the trees forecast monthly rates is small and does not hold up reliably in real time. Any honest comparison should include a benchmark that knows the base effect.
+**10. A test for nested models (Clark–West): RW-B can be improved, but not mainly by machine learning.** RW-B is nested in the linear models, so the Diebold–Mariano test is too strict (`clark_west.py`, results in `results/clark_west/`). With the Clark–West test many more models beat RW-B, linear ones nearly as often as trees (CPI monthly-rate setup: AR-m 6 of 12 cells, trees 26 of 36). Tested directly against the linear AR-m, the trees win in only 5 of 36 cells for CPI (all 2000–07) and in none for PCE, CPI less food or real time.
+
+**Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
 
@@ -178,7 +180,7 @@ Predicting the change from today fixes both, and is standard in the forecasting 
 
 ## Next steps
 
-1. Tests for nested models and changing rankings (Clark–West, Giacomini–Rossi, model confidence set).
+1. Tests for changing rankings and many models at once (Giacomini–Rossi, model confidence set).
 2. Targeted predictors, a data-driven number of factors, and tuned models, tested on a hold-out period.
 3. Add survey inflation expectations (Michigan, SPF) and neural networks.
 4. Apply the base-effect benchmark to Kazakhstan and the UK to see if the finding holds in other economies.
