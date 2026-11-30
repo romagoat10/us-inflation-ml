@@ -144,6 +144,17 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - 2000–2026: tuned ÷ untuned between 0.89 and 1.05, never significantly better, significantly worse in 4 of 72 (by 3–5%). Tuned models beat RW-B significantly in 7 of 72 cells, mostly the same cells as before; tuned monthly-rate trees beat AR-m only at 6 and 12 months in 2000–07.
 - **Led to:** the results do not depend on the tree settings.
 
+## 14. Further checks
+
+- **Why:** answer weaknesses noted in a read-through: Holm only within cells, outcomes revised rather than first releases, tuning by average over horizons, and the approximation behind the base effect.
+- **What:** on saved forecasts only (`extra_checks.py`, results in `results/extra_checks/`): Holm across every horizon, period and model of a comparison; real-time forecasts scored against first-release 12-month inflation (vintage dated target + 1); best tuning setting per horizon vs the chosen one; RW-B given the true future monthly rates.
+- **Found:**
+  - Holm across all cells: direct 0 of 96 (GB at 3 months after 2020 drops out), monthly-rate 4 of 48 (RF-m+F at 1, 3, 6 months and GB-m at 3 months, all 2000–07), real time 0 of 108.
+  - First releases: RW-B 17–30% better than RW at 1–3 months; the same two real-time cells significant.
+  - Per-horizon tuning lowers the 1985–99 RMSE by at most 1.3% (4.9% for direct GB at 12 months).
+  - Approximation error RMSE 0.013–0.046 pp, under 0.2% of RW-B's MSE.
+- **Led to:** the conclusion stands; the one direct-model win is not robust to a correction across all cells.
+
 ---
 
 ## Next experiments (planned, not run yet)

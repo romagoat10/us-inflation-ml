@@ -58,6 +58,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **13. Tuned trees.** Tree settings tuned on 1985–99 only and then run once on 2000–2026 are within 0.89–1.05 of the untuned ones and never significantly better; mostly the same cells beat RW-B (`tune_trees.py`, results in `results/fredmd_tuned_em/`).
 
+**14. Further checks.** With the Holm correction across all cells, no direct-model or real-time result stays significant against RW-B, and four monthly-rate cells in 2000–07 do. Scoring real-time forecasts against first releases, tuning by horizon and the approximation in the base effect change little (`extra_checks.py`, results in `results/extra_checks/`).
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
@@ -182,7 +184,7 @@ Predicting the change from today fixes both, and is standard in the forecasting 
 - Points 1–7 use final revised data; only point 8 uses real-time vintages (and ignores the exact release day within the month).
 - Plain principal-component factors (5 of them). Tree settings were tuned once on 1985–99 over a small grid and changed little (point 13); targeted predictors or a data-driven number of factors might still help.
 - One country so far in this setup (the Kazakhstan study predates the base-effect benchmark).
-- The Holm correction is applied across models within each horizon and period, not across all 12 horizon-period cells.
+- The main tables apply the Holm correction within each horizon and period; across all cells only four monthly-rate cells in 2000–07 stay significant (point 14).
 
 ## Next steps
 

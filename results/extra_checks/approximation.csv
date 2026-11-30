@@ -1,0 +1,4 @@
+horizon,rmse_approx,max_abs_approx,rmse_RWB,share_of_RWB_mse_pct
+1,0.013,0.075,0.313,0.18
+3,0.029,0.145,0.748,0.15
+6,0.046,0.192,1.228,0.14

@@ -1,0 +1,4 @@
+set,tests,sig_within_cell,sig_all_cells,survivors
+direct,96,1,0,
+monthly,48,8,4,"RF-m+F h1 2000-2007 (0.88, p=0.002); GB-m h3 2000-2007 (0.83, p=0.026); RF-m+F h3 2000-2007 (0.88, p=0.029); RF-m+F h6 2000-2007 (0.86, p=0.033)"
+real time,108,2,0,
