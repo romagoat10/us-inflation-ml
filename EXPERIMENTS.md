@@ -164,6 +164,13 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - Jul 2008–Dec 2009 (6% of target months) gives 38–50% of the 1-month gain over RW-B of AR-m, GB-m, RF-m+F and Ridge-m, and 32–47% of the 3-month gain of the trees and Ridge-m. Monthly CPI fell 0.9% (Oct 2008) and 1.8% (Nov 2008); RW-B, which assumes the 12-month average, forecast 3.25% for Nov 2008 against 1.10% (models 2.2–2.9%). In the top 10% of gap months the models are 13–24% better than RW-B at 1 month, 8–13% otherwise.
 - **Led to:** both results have a mechanical explanation; why the trees gain more than AR-m at 3–6 months remains open.
 
+## 16. How much of each model's gain is the base effect
+
+- **Why:** make the novelty concrete. RW-B has no parameters, so a model's gain over RW splits into the gain of RW-B over RW (arithmetic) and the model's gain over RW-B (learned).
+- **What:** share = [MSE(RW) − MSE(RW-B)] / [MSE(RW) − MSE(model)] on saved forecasts, 2000–2026 and by period, 1–6 months, revised and real time. Script: `base_effect_share.py`, results in `results/base_effect_share/`.
+- **Found:** direct GB 99% at 1, 3 and 6 months; monthly-rate trees 79–87% at 1–3 months and 64–75% at 6 months; real time 80–87% at 1–3 months. Direct trees with factors are above 100% at 3–6 months (worse than RW-B).
+- **Led to:** Section 3.1 and Appendix B; the headline number for the paper.
+
 ---
 
 ## Next experiments (planned, not run yet)

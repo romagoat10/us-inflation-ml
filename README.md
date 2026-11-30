@@ -62,6 +62,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **15. Two explanations.** FAAR fails mainly because it sees only 3 monthly rates and so cannot compute the base effect; with 12 lags it is close to AR12 before 2020. The 2008–09 gains come from reacting to the sharp monthly falls in late 2008, which RW-B averages away (`explain.py`, results in `results/explain/`).
 
+**16. How much is arithmetic.** RW-B alone accounts for 99% of direct gradient boosting's gain over the random walk at 1–6 months, and 79–87% of the monthly-rate trees' gain at 1–3 months (`base_effect_share.py`, results in `results/base_effect_share/`).
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)

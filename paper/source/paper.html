@@ -42,7 +42,7 @@
 
 <div class="abstract">
 <h2>Abstract</h2>
-<p>Machine learning models often beat the random walk when forecasting 12-month inflation. Part of that gain needs no learning: at horizons shorter than a year, the monthly rates that will leave the 12-month window are already known, so part of the coming change is known today. I call this the base effect and build a benchmark, RW-B, that adds only this arithmetic to the random walk. In pseudo out-of-sample forecasts of US CPI inflation from 2000 to 2026 with the 126-series FRED-MD panel, under a design written down before the main run, RW-B alone is 20–35% more accurate than the random walk at 1 and 3 months. Gradient boosting is 15–42% more accurate than the random walk at those horizons, but against RW-B only 1 of 60 machine learning cells is significantly better, a linear 12-lag autoregression is as accurate there, and that cell is not significant when the correction for multiple tests covers all cells. When the models forecast monthly rates instead, tree models gain 10–17% over RW-B in some periods with revised data, but in a real-time test with 317 historical FRED-MD vintages only 1 of 48 of these cells remains significant. A test for nested models shows that RW-B can be improved upon, but linear models do so nearly as often as trees, and LASSO and ridge with the same inputs match the trees at 1 and 3 months. PCE inflation and CPI less food give the same picture, and tuning the tree settings changes little. A model confidence set never excludes RW-B, and in rolling windows the only significant gains over it come from the 2008–09 swing in inflation. Most of machine learning’s measured edge over the random walk is the base effect, and comparisons of year-over-year inflation forecasts should include a benchmark that knows it.</p>
+<p>Machine learning models often beat the random walk when forecasting 12-month inflation. Part of that gain needs no learning: at horizons shorter than a year, the monthly rates that will leave the 12-month window are already known, so part of the coming change is known today. I call this the base effect and build a benchmark, RW-B, that adds only this arithmetic to the random walk. In pseudo out-of-sample forecasts of US CPI inflation from 2000 to 2026 with the 126-series FRED-MD panel, under a design written down before the main run, RW-B alone is 20–35% more accurate than the random walk at 1 and 3 months. Gradient boosting is 15–42% more accurate than the random walk at those horizons, and RW-B alone accounts for 99% of that gain in mean squared error, so against RW-B only 1 of 60 machine learning cells is significantly better, a linear 12-lag autoregression is as accurate there, and that cell is not significant when the correction for multiple tests covers all cells. When the models forecast monthly rates instead, tree models gain 10–17% over RW-B in some periods with revised data, but in a real-time test with 317 historical FRED-MD vintages only 1 of 48 of these cells remains significant. A test for nested models shows that RW-B can be improved upon, but linear models do so nearly as often as trees, and LASSO and ridge with the same inputs match the trees at 1 and 3 months. PCE inflation and CPI less food give the same picture, and tuning the tree settings changes little. A model confidence set never excludes RW-B, and in rolling windows the only significant gains over it come from the 2008–09 swing in inflation. Most of machine learning’s measured edge over the random walk is the base effect, and comparisons of year-over-year inflation forecasts should include a benchmark that knows it.</p>
 </div>
 
 <h2>1. Introduction</h2>
@@ -51,7 +51,7 @@
 <p>I first tested machine learning on Kazakhstan’s inflation, where gradient boosting beat the random walk by 10–25% but only 1 of 24 comparisons was significant. With more than 25 years of US forecasts the tests have more power, and FRED-MD is the panel used by much of the machine learning literature, so this paper moves to the United States.</p>
 <p>The contributions are:</p>
 <ol>
-<li>A benchmark, RW-B, that isolates the base effect with no estimation (Section 3).</li>
+<li>A benchmark, RW-B, that isolates the base effect with no estimation, and with it a split of any model’s gain over the random walk into the part that is arithmetic and the part that is learned (Section 3). For direct gradient boosting the arithmetic is 99% of the gain at 1–6 months.</li>
 <li>A pre-specified comparison on the full FRED-MD panel showing that the base effect accounts for almost all of machine learning’s gain over the random walk when the models forecast 12-month inflation directly, including a failed replication of an exploratory 12-month win (Sections 5.1–5.2).</li>
 <li>Evidence that the extra gain tree models show when they forecast monthly rates mostly disappears in real time (Sections 5.3–5.4).</li>
 <li>Evidence that what is left is mostly not nonlinearity: linear models with the same inputs, including LASSO and ridge, do about as well, also under a test for nested models (Section 5.5). The conclusion holds for another factor step, two other price indexes, a model confidence set, a test for changing rankings and tuned tree settings (Sections 5.6–5.9).</li>
@@ -73,6 +73,11 @@
 <p>The first bracket is unknown. The second, which I call the base effect B(t,h), is known at time t. The RW-B benchmark keeps the random walk but subtracts B and assumes the coming months will equal the average monthly rate of the last 12 months, m̄(t):</p>
 <p class="eq">RW-B: &nbsp; π̂(t+h) = π(t) − B(t,h) + h · m̄(t).</p>
 <p>Because inflation is measured in percent changes the sum is approximate, but the error this causes is tiny (Section 5.9). RW-B has no parameters to estimate. At h = 12 the base effect covers the whole window, B equals π(t) and RW-B reduces to the random walk. This gives a built-in check: if a model’s advantage is the base effect, its gain over RW-B should be small at 1–6 months, and at 12 months RW-B is no harder to beat than the random walk.</p>
+
+<h3>3.1 How RW-B differs from existing approaches</h3>
+<p>RW-B is not a new forecasting method, and it is not meant to be one. Several existing approaches also build the known months into a forecast of 12-month inflation. Iterated forecasts of monthly inflation do it automatically (Marcellino, Stock and Watson, 2006), path-average forecasts add up forecasts of the coming monthly changes (Goulet Coulombe et al., 2021; Berben, Rasiawan and de Winter, 2025), and forecasters at the Czech National Bank combine monthly forecasts with the realised months (Blaha et al., 2026). These are ways to forecast well. RW-B is the simplest member of this family: it forecasts every coming month with the average of the last 12 and estimates nothing. That makes it a benchmark for measuring, not a competitor. Because it has no parameters, any model’s gain over the random walk splits into two parts: the gain of RW-B over the random walk, which is pure arithmetic, and the model’s gain over RW-B, which is what it actually learned.</p>
+<p>RW-B is also what the random walk of Atkeson and Ohanian (2001) becomes when the target overlaps with data already known. Their forecast of inflation over the next four quarters is inflation over the past four, and the two windows do not overlap, so there is nothing to adjust; at h = 12 months RW-B is that same random walk. Using the 12-month average for the coming months, rather than the latest monthly rate, keeps RW-B from reacting to noise in a single month, and is close in spirit to the slowly varying local mean that Faust and Wright (2013) recommend.</p>
+<p>What the split adds can be measured. For direct gradient boosting, RW-B alone accounts for 99% of the model’s gain in mean squared error over the random walk at 1, 3 and 6 months over 2000–2026. For the monthly-rate trees, which have the base effect built in, it accounts for 79–87% at 1 and 3 months and 64–75% at 6 months, and in real time for 80–87% at 1 and 3 months (Table B1). A comparison against the random walk alone reports the whole gain; RW-B shows how little of it is learned.</p>
 
 <h2>4. Data and method</h2>
 <h3>4.1 Data</h3>
@@ -113,7 +118,7 @@
 <tr><td>6 months</td><td class="n">0.87 (0.068)</td><td class="n">0.88 (0.102)</td><td class="n">0.80 (0.046)</td></tr>
 <tr><td>12 months</td><td class="n">1.00</td><td class="n">1.00</td><td class="n">1.00</td></tr>
 </table>
-<p>RW-B is 20–35% more accurate than the random walk at 1 and 3 months, and the gain is significant in five of these six cells. The gain shrinks with the horizon, as the arithmetic predicts. For comparison, gradient boosting’s RMSE relative to the random walk is 0.65, 0.76 and 0.58 at 1 month and 0.71, 0.85 and 0.61 at 3 months in the three periods: close to RW-B, and taken at face value a large machine learning win.</p>
+<p>RW-B is 20–35% more accurate than the random walk at 1 and 3 months, and the gain is significant in five of these six cells. The gain shrinks with the horizon, as the arithmetic predicts. For comparison, gradient boosting’s RMSE relative to the random walk is 0.65, 0.76 and 0.58 at 1 month and 0.71, 0.85 and 0.61 at 3 months in the three periods: close to RW-B, and taken at face value a large machine learning win. Over 2000–2026, RW-B accounts for 99% of gradient boosting’s gain in mean squared error over the random walk at 1, 3 and 6 months (Section 3.1).</p>
 
 <h3>5.2 Beyond the base effect, the direct models add almost nothing</h3>
 <table>
@@ -375,7 +380,7 @@
 </ol>
 
 <h2>Appendix A. Order of the experiments</h2>
-<p>All experiments are listed in the order they were run, so the reader can see which results shaped the design and which tested it. Experiments 1–4 are exploratory. Experiment 5 was pre-specified and run once. Experiments 6–15 were added afterwards. Details are in EXPERIMENTS.md in the repository.</p>
+<p>All experiments are listed in the order they were run, so the reader can see which results shaped the design and which tested it. Experiments 1–4 are exploratory. Experiment 5 was pre-specified and run once. Experiments 6–16 were added afterwards. Details are in EXPERIMENTS.md in the repository.</p>
 <table class="split">
 <caption>Table A1. Experiments in order.</caption>
 <tr><th>#</th><th>Experiment</th><th>Why</th><th>Main finding</th><th>Led to</th></tr>
@@ -395,7 +400,21 @@
 <tr><td>13</td><td>Tree settings tuned on 1985–99</td><td>Check that the trees were not badly set</td><td>Tuned within 0.89–1.05 of untuned, never significantly better; mostly the same cells beat RW-B</td><td>The results do not depend on the tree settings</td></tr>
 <tr><td>14</td><td>Further checks</td><td>Answer weaknesses in the design</td><td>Holm across all cells: 0 direct and 0 real-time wins, 4 monthly-rate cells (2000–07); first-release outcomes change little; per-horizon tuning gains ≤ 4.9%; approximation error &lt; 0.2% of MSE</td><td>No change to the conclusion; the one direct win is not robust</td></tr>
 <tr><td>15</td><td>Two explanations tested</td><td>Why FAAR fails; what drives 2008–09</td><td>FAAR lacks the 12 lags needed for the base effect (FAAR12 close to AR12 before 2020); 2008–09 gains come from reacting to the sharp monthly falls that RW-B averages away</td><td>Both results have a mechanical explanation</td></tr>
+<tr><td>16</td><td>Share of each gain that is the base effect</td><td>Make the novelty concrete</td><td>RW-B captures 99% of direct GB's gain over RW at 1–6 months and 79–87% of the monthly-rate trees' gain at 1–3 months</td><td>Section 3.1 and Appendix B</td></tr>
 </table>
+
+<h2>Appendix B. How much of each model’s gain is the base effect</h2>
+<table>
+<caption>Table B1. Share of each model’s gain over the random walk that RW-B already captures, 2000–2026, in % (the gain in mean squared error of RW-B over the random walk divided by that of the model). 100 = the model gains exactly what the arithmetic of the base effect gives; above 100 = the model is less accurate than RW-B. At 12 months RW-B equals the random walk.</caption>
+<tr><th>Data</th><th>Horizon</th><th class="n">GB</th><th class="n">GB+F</th><th class="n">RF+F</th><th class="n">AR12</th><th class="n">AR-m</th><th class="n">GB-m</th><th class="n">GB-m+F</th><th class="n">RF-m+F</th></tr>
+<tr><td>Revised</td><td>1 month</td><td class="n">99</td><td class="n">99</td><td class="n">111</td><td class="n">85</td><td class="n">85</td><td class="n">85</td><td class="n">87</td><td class="n">83</td></tr>
+<tr><td></td><td>3 months</td><td class="n">99</td><td class="n">145</td><td class="n">133</td><td class="n">91</td><td class="n">89</td><td class="n">79</td><td class="n">84</td><td class="n">79</td></tr>
+<tr><td></td><td>6 months</td><td class="n">99</td><td class="n">262</td><td class="n">234</td><td class="n">104</td><td class="n">94</td><td class="n">68</td><td class="n">75</td><td class="n">64</td></tr>
+<tr><td>Real time</td><td>1 month</td><td class="n">104</td><td class="n">102</td><td class="n">116</td><td class="n">86</td><td class="n">85</td><td class="n">86</td><td class="n">87</td><td class="n">82</td></tr>
+<tr><td></td><td>3 months</td><td class="n">102</td><td class="n">135</td><td class="n">153</td><td class="n">96</td><td class="n">93</td><td class="n">81</td><td class="n">85</td><td class="n">80</td></tr>
+<tr><td></td><td>6 months</td><td class="n">112</td><td class="n">200</td><td class="n">591</td><td class="n">115</td><td class="n">101</td><td class="n">70</td><td class="n">80</td><td class="n">65</td></tr>
+</table>
+<p>For the direct tree models with factors the share is above 100% at 3 and 6 months, because they are less accurate than RW-B there. The linear AR12 and AR-m are close to RW-B at every horizon, as expected, since they contain it. Script: base_effect_share.py.</p>
 
 </body>
 </html>
