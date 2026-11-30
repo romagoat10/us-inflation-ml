@@ -218,4 +218,4 @@ python base_effect.py
 python figures.py
 ```
 
-`forecast.py` takes about 20–40 minutes. The data in `data/` let the results be reproduced without downloading.
+`forecast.py` takes about 20–40 minutes. The data in `data/` let the results be reproduced without downloading. A fresh clone was re-run on 1 December 2026 and reproduced the saved results exactly; see `AUDIT.md`.
