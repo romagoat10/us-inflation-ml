@@ -155,6 +155,15 @@ Experiments 1–4 are **exploratory**: they shaped the design. Experiment 5 is *
   - Approximation error RMSE 0.013–0.046 pp, under 0.2% of RW-B's MSE.
 - **Led to:** the conclusion stands; the one direct-model win is not robust to a correction across all cells.
 
+## 15. Two explanations tested
+
+- **Why:** the paper reported two results without explaining them: FAAR is worse than RW-B everywhere, and the trees' significant gains come from 2008–09.
+- **What:** `explain.py` (results in `results/explain/`). (1) Linear variants with the pre-specified data and refits: AR, AR12, FAAR, FAAR12 (12 lags + 5 factors), FAAR12 with 1 or 2 factors. (2) On the saved monthly-rate forecasts, the squared-error gain over RW-B split by target month and by the gap at the origin between the mean of the last 3 and the last 12 monthly rates.
+- **Found:**
+  - AR and FAAR see only 3 monthly rates and cannot compute the base effect: AR is 26–61% worse than RW-B at 1 month, AR12 6–13% better. FAAR12 is within 8% of AR12 at 1–3 months before 2020 (significantly better at 1 month in 2000–07, 0.92, p = 0.004); after 2020 the simple factors hurt (21–47% worse than AR12, not significant), and fewer factors do not help.
+  - Jul 2008–Dec 2009 (6% of target months) gives 38–50% of the 1-month gain over RW-B of AR-m, GB-m, RF-m+F and Ridge-m, and 32–47% of the 3-month gain of the trees and Ridge-m. Monthly CPI fell 0.9% (Oct 2008) and 1.8% (Nov 2008); RW-B, which assumes the 12-month average, forecast 3.25% for Nov 2008 against 1.10% (models 2.2–2.9%). In the top 10% of gap months the models are 13–24% better than RW-B at 1 month, 8–13% otherwise.
+- **Led to:** both results have a mechanical explanation; why the trees gain more than AR-m at 3–6 months remains open.
+
 ---
 
 ## Next experiments (planned, not run yet)

@@ -60,6 +60,8 @@ Same code and settings as the exploratory runs below, on the FRED-MD vintage of 
 
 **14. Further checks.** With the Holm correction across all cells, no direct-model or real-time result stays significant against RW-B, and four monthly-rate cells in 2000–07 do. Scoring real-time forecasts against first releases, tuning by horizon and the approximation in the base effect change little (`extra_checks.py`, results in `results/extra_checks/`).
 
+**15. Two explanations.** FAAR fails mainly because it sees only 3 monthly rates and so cannot compute the base effect; with 12 lags it is close to AR12 before 2020. The 2008–09 gains come from reacting to the sharp monthly falls in late 2008, which RW-B averages away (`explain.py`, results in `results/explain/`).
+
 **Conclusion:** for US inflation, the headline "machine learning beats the random walk" is mostly the base effect. Beyond it, the extra gain is small, a linear model with the same inputs gets most of it, and the machine-learning part does not hold up in real time. Any honest comparison should include a benchmark that knows the base effect.
 
 ## Exploratory runs (21-series DBnomics panel)
